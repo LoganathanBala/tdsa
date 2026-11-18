@@ -39,7 +39,7 @@ function Board() {
           />
 
         <div className="relative w-full flex justify-center items-center">
-            <div className="group w-full flex flex-col items-center shadow-2xl rounded-lg md:w-[28%] md:p-4 md:justify-center md:items-center hover:bg-blue-900">
+            <div className="group w-full flex flex-col items-center shadow-2xl rounded-lg md:w-[28%] md:p-4 md:justify-center md:items-center transition delay-150 duration-300 hover:shadow-blue-200 hover:bg-blue-700">
               <div className="w-fit">
                 <img className="rounded-4xl" src={President} alt="Poorna Pushkala" />
               </div>
@@ -51,15 +51,7 @@ function Board() {
           </div>
 
         <div className="container relative w-full flex gap-10 flex-col justify-center flex-wrap mt-10 pb-10 md:flex-row">
-            <div className="w-full flex flex-col items-center p-2 border-2 border-blue-900 rounded-md md:w-[28%]">
-              <div className="w-3/4 pt-5">
-                <img src={userImg} alt="" />
-              </div>
-              <div className="text-center text-blue-900 my-5">
-                <h4 className="text-2xl font-extrabold">P.Sakthivel<sub className="font-bold text-xs top-0 pl-1">Rtd. RPF</sub></h4>
-                <h6 className="font-medium">Vice President</h6>
-              </div>
-            </div>
+           
             <div className="w-full flex flex-col items-center p-2 border-2 border-blue-900 rounded-md md:w-[28%]">
               <div className="w-3/4 pt-5">
                 <img src={userImg} alt="" />
@@ -69,6 +61,7 @@ function Board() {
                 <h6 className="font-medium">Vice President</h6>
               </div>
             </div>
+
             <div className="w-full flex flex-col items-center p-2 border-2 border-blue-900 rounded-md md:w-[28%]">
               <div className="w-3/4 pt-5">
                 <img src={userImg} alt="" />
@@ -77,7 +70,11 @@ function Board() {
                 <h4 className="text-2xl font-extrabold">Mr.Siva Kumar</h4>
                 <h6 className="font-medium">Vice President</h6>
               </div>
-            </div>  
+            </div>                          
+        </div>
+
+        <div className="container relative w-full flex gap-10 flex-col justify-center flex-wrap mt-10 pb-10 md:flex-row">
+            
             <div className="w-full flex flex-col items-center p-2 border-2 border-blue-900 rounded-md md:w-[28%]">
               <div className="w-3/4 pt-5">
                 <img src={userImg} alt="" />
