@@ -124,6 +124,11 @@ function Header() {
                             Gallery
                           </Link>
                         </li>
+                        <li className="hover:bg-blue-500 hover:text-white p-2 py-4 cursor-pointer transition hover:transition-all">
+                          <Link to="/blogs" className="text-md text-blue-900">
+                            Blogs
+                          </Link>
+                        </li>
                       </ul>
                     </a>
                   </li>
@@ -331,6 +336,14 @@ function Header() {
                             className="text-blue-900 text-md font-medium uppercase"
                           >
                             Gallery
+                          </Link>
+                        </li>
+                        <li className="p-2 pb-1">
+                          <Link
+                           to="/blogs"
+                            className="text-blue-900 text-md font-medium uppercase"
+                          >
+                            Blogs
                           </Link>
                         </li>
                       </ul>

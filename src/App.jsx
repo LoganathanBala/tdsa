@@ -10,6 +10,7 @@ import Gallery from './assets/pages/Gallery';
 import Press from './assets/pages/Press';
 import Results from './assets/pages/Results';
 import Team from './assets/pages/Team';
+import Blogs from './assets/pages/Blogs';
 
 
 function App() {
@@ -23,10 +24,11 @@ function App() {
         <Route path="/board" element={<Board />} /> 
         <Route path="/members" element={<Members />} /> 
         <Route path="/gallery" element={<Gallery />} /> 
+         <Route path="/blogs" element={<Blogs />} /> 
         <Route path="/press" element={<Press />} /> 
         <Route path="/results" element={<Results />} />        
         <Route path="/contact" element={<Contact />} />
-        <Route path="/members/:id" element={<Team />} />
+        <Route path="/members/:clubname" element={<Team />} />
       </Routes>
     </Router>
      

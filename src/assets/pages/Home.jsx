@@ -118,7 +118,7 @@ function Home() {
           </div>
         </div>
 
-        <div className="realtive h-full w-full bg-linear-to-t from-white-500 to-blue-900 lg:h-96 p-10 mb-8 border-b-2 border-blue-950">
+        <div className="realtive h-full w-full bg-linear-to-t from-white-500 to-blue-900 lg:h-96 p-10 my-20">
           <h3 className="text-4xl font-bold text-white pb-4 text-center">
             About Us
           </h3>
@@ -152,7 +152,7 @@ function Home() {
             <h4 className="worksans text-2xl text-blue-950 font-bold pb-2 text-center sm:text-left">
               Latest News
             </h4>
-            <p className=" font-medium text-blue-950 text-center sm:text-left">
+            <p className=" font-medium text-blue-950 text-center sm:text-left mb-10">
               Lorem Ipsum is simply dummy text of the printing and typesetting
               industry. Lorem Ipsum has been the industry's standard dummy text
               ever since the 1500s, when an unknown printer took a galley of
@@ -160,6 +160,9 @@ function Home() {
               survived not only five centuries, but also the leap into
               electronic typesetting
             </p>
+            <button className="bg-sky-500 rounded-md text-white  font-medium px-8 py-2 cursor-pointer transition hover:bg-blue-950">
+              Know More
+            </button>
           </div>
           <div className="w-full bg-linear-to-tl from-white-500 to-blue-900 h-96 sm:w-1/2">
             

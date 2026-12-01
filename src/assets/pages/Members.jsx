@@ -1,20 +1,24 @@
 import Header from "../inc/Header";
 import Footer from "../inc/Footer";
 import tdskLogo from "../images/tdsa-logo.png";
-import genralBannerImg from "../images/general-banner.png";
 import GlareHover from '../../components/GlareHover';
 import { Link } from "react-router-dom"; 
 import { useNavigate } from "react-router-dom";
 import { clubpeople } from "../pages/Club/ClubDetails.js";
 
+
 function Members() {
   const navigate = useNavigate();
-//   const createSlug = (clubname) => {
-//   return clubname
-//     .toLowerCase()
-//     .trim()
-//     .replace(/\s+/g, "-");
-// };
+  const createSlug = (clubname) => {
+  return clubname
+    .toLowerCase()
+    .trim()
+    .replace(/\s+/g, "-");
+};
+  const handleClick = (clubname) => {
+    navigate(clubname);
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  };
   return (
     <>
 
@@ -29,17 +33,13 @@ function Members() {
       <div className="relative w-full flex gap-5 flex-col justify-start p-4 flex-wrap my-10 md:pl-14 md:flex-row">
         
             {clubpeople.map((club) => (
-            <div
-              key={club.id}  
-              // onClick={() =>
-              // window.open(
-              //   `/members/${createSlug(club.clubname)}`,
-              //   "_blank",
-              //   "noopener,noreferrer"
-              // )}            
-              onClick={() => window.open(`/members/${club.id}`, "_blank", "noopener,noreferrer")}
+            <Link
+              key={club.id}
+              onClick={() => handleClick(club.clubname)}
+              to={`/members/${createSlug(club.clubname)}`}
               className="w-full flex flex-col items-center p-2 border-2 border-blue-900 rounded-md md:w-[23%]"
             >
+              
               <GlareHover
                   glareColor="#ffffff"
                   glareOpacity={0.3}
@@ -56,7 +56,7 @@ function Members() {
                     <h6 className="font-medium capitalize ">{club.clubname}</h6>
                   </div>
               </GlareHover>
-            </div>
+            </Link>
             ))}
              
       </div>      
