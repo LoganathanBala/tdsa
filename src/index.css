@@ -226,3 +226,17 @@ path.two {
   top: 2.5px;
   padding-left: 5px;
 }
+
+@keyframes rainbow-shift {
+  0% {
+    background-position: 0% 50%;
+  }
+  100% {
+    background-position: 200% 50%;
+  }
+}
+
+.animate-rainbow {
+  background-size: 200% auto;
+  animation: rainbow-shift 5s linear infinite;
+}

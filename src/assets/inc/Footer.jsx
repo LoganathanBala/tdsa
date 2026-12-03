@@ -33,13 +33,15 @@ function Footer() {
         </div>
         <div className="w-full px-4 sm:px-0 sm:w-1/3">
              <h3 className="pb-2 text-xl font-bold text-white sm:text-lg">Affiliated</h3>
-             <p className="text-md font-medium text-white">Indian Silambam Fedration</p>
-             <p className="text-md font-medium text-white">Tamilnadu Silambam Association</p>             
+             <div className="flex flex-col gap-2">
+             <a href="https://www.indiansilambamfederation.com/" target="_blank" rel="noopener noreferrer" className="text-md font-medium text-white">Indian Silambam Fedration</a>
+             <a href="https://www.tamilnadusilambamassociation.org/" target="_blank" rel="noopener noreferrer" className="text-md font-medium text-white">Tamilnadu Silambam Association</a>
+             </div>
         </div>
       </div>
       <div className="flex justify-between bg-black flex-col items-center gap-2 py-4 lg:px-60 md:px-10 sm:flex-row">
           <div className="text-md font-semibold text-white">
-            Copyright &#169; 2025 TDSA.
+            Copyright &#169; {new Date().getFullYear()} TDSA.
           </div> 
           <div className="flex flex-row gap-4">
             <a href="#" className="text-md font-semibold text-white hover:underline">Terms & Conditions</a>

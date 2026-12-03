@@ -2,6 +2,7 @@ import tdsaLogo from "../images/tdsa-logo.png";
 import CurrentDateTime from "./Date";
 import React, { useState } from "react";
 import { Link, NavLink } from "react-router-dom";
+import ShinyText from "../../components/ShinyText";
 
 function Header() {
   const [isOpen, setIsOpen] = useState(false);
@@ -33,25 +34,45 @@ function Header() {
             </div>
             <div className="flex flex-col ml-auto mr-auto lg:w-[70%] md:w-full">
               <div className="flex bg-blue-900 justify-between items-center py-4 px-8 w-auto">
-                <div className="icon flex gap-1 text-white">
-                  <svg
-                    xmlns="http://www.w3.org/2000/svg"
-                    fill="none"
-                    viewBox="0 0 24 24"
-                    stroke-width="1.5"
-                    stroke="currentColor"
-                    class="size-6"
-                  >
-                    <path
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                      d="M21.75 6.75v10.5a2.25 2.25 0 0 1-2.25 2.25h-15a2.25 2.25 0 0 1-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25m19.5 0v.243a2.25 2.25 0 0 1-1.07 1.916l-7.5 4.615a2.25 2.25 0 0 1-2.36 0L3.32 8.91a2.25 2.25 0 0 1-1.07-1.916V6.75"
+                <div className="flex flex-row gap-5 items-center">
+                  <a href="https://www.indiansilambamfederation.com/" target="_blank" rel="noopener noreferrer" className="inline-block bg-clip-text font-bold text-transparent text-lg hover:underline hover:transition-all">
+                
+                  <ShinyText
+                      text="ISF"
+                      speed={1.8}
+                      delay={0.5}
+                      color="#fff"
+                      shineColor="#000"
+                      spread={90}
+                      direction="left"
+                      yoyo={true}
+                      // pauseOnHover
+                      disabled={false}
+                      className="inline-block bg-gradient-to-r from-red-500 via-yellow-400 via-green-500 via-blue-500 to-purple-600 bg-clip-text font-bold text-transparent text-lg hover:underline hover:transition-all"
                     />
-                  </svg>
-                  <a href="#" className="hover:underline hover:transition-all text-white">
-                    tdsa@gmail.com
-                  </a>
+                     </a>
+                  <div className="icon flex gap-1 text-white">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      fill="none"
+                      viewBox="0 0 24 24"
+                      stroke-width="1.5"
+                      stroke="currentColor"
+                      class="size-6"
+                    >
+                      <path
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        d="M21.75 6.75v10.5a2.25 2.25 0 0 1-2.25 2.25h-15a2.25 2.25 0 0 1-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25m19.5 0v.243a2.25 2.25 0 0 1-1.07 1.916l-7.5 4.615a2.25 2.25 0 0 1-2.36 0L3.32 8.91a2.25 2.25 0 0 1-1.07-1.916V6.75"
+                      />
+                    </svg>
+                    <a href="#" className="hover:underline hover:transition-all text-white">
+                      tdsa@gmail.com
+                    </a>
+                  </div>
                 </div>
+                
+                
                 <div className="flex gap-2 flex-row">
                   <a href="#" className="hover:underline text-white">
                     {" "}
@@ -69,25 +90,25 @@ function Header() {
               </div>
               <div className="main-menu flex items-center">
                 <ul className="list-none flex w-full flex-wrap p-0 m-0 items-center">
-                  <li className="relative flex grow-1 justify-center hover:bg-blue-900 hover:text-white p-2 py-4 cursor-pointer transition border-l-1 border-r-1 border-gray-200 hover:transition-all hover:border-l-[1px] hover:border-t-white hover:border-blue-900">
+                  <li className="relative flex grow-1 justify-center cursor-pointer transition border-r-1 border-gray-300 hover:transition-all">
                     <NavLink
                       to="/"
                       className={({ isActive }) =>
                         isActive
-                          ? "active-link bg-blue-900 text-white text-md font-bold"
-                          : "text-md font-bold text-blue-900"
+                         ? "active-link text-white text-md font-bold px-2 py-4"
+                          : "flex grow-1 justify-center text-md font-bold text-blue-900 px-2 py-4 hover:bg-blue-900 hover:text-white"
                       }
                     >
                       Home
                     </NavLink>
                   </li>
-                  <li className="relative flex grow-1 justify-center hover:bg-blue-900 hover:text-white p-2 py-4 cursor-pointer transition border-r-1 border-gray-300 hover:transition-all">
+                  <li className="relative flex grow-1 justify-center cursor-pointer transition border-r-1 border-gray-300 hover:transition-all">
                     <NavLink
                       to="/about"
                       className={({ isActive }) =>
                         isActive
-                          ? "active-link bg-blue-900 text-white text-md font-bold"
-                          : "text-md font-bold text-blue-900"
+                          ? "active-link text-white text-md font-bold px-2 py-4"
+                          : "flex grow-1 justify-center text-md font-bold text-blue-900 px-2 py-4 hover:bg-blue-900 hover:text-white"
                       }
                     >
                       About Us
@@ -95,15 +116,15 @@ function Header() {
                   </li>
                   <li className="menu relative flex grow-1 justify-center hover:bg-blue-900 hover:text-white p-2 py-4 cursor-pointer transition border-r-1 border-gray-300 hover:transition-all">
                     <a className="text-md font-bold text-blue-900">
-                      Members
+                      Office Bearers
                       <ul className="sub-menu hidden absolute z-10 bg-white flex-col top-14 w-full left-0 boreder-2 border-gray-400">
-                        <li className="text-blue-900 hover:bg-blue-500 hover:text-white p-2 py-4 cursor-pointer transition hover:transition-all">
-                          <Link to="/board" className="text-md text-blue-900">
+                        <li className="relative block cursor-pointer transition hover:transition-all">
+                          <Link to="/boardmembers" className=" relative flex items-center text-md text-blue-900 hover:bg-blue-500 hover:text-white p-2 py-4 cursor-pointer transition hover:transition-all">
                             Board of Members
                           </Link>
                         </li>
-                        <li className="hover:bg-blue-500 hover:text-white p-2 py-4 cursor-pointer transition hover:transition-all">
-                          <Link to="/members" className="text-md text-blue-900">
+                        <li className="relative block cursor-pointer transition hover:transition-all">
+                          <Link to="/members" className=" relative flex items-center text-md text-blue-900 hover:bg-blue-500 hover:text-white p-2 py-4 cursor-pointer transition hover:transition-all">
                             Members
                           </Link>
                         </li>
@@ -114,18 +135,18 @@ function Header() {
                     <a className="text-md font-bold text-blue-900">
                       Media
                       <ul className="sub-menu hidden absolute z-10 bg-white flex-col top-14 w-full left-0 boreder-2 border-gray-400">
-                        <li className="text-blue-900 hover:bg-blue-500 hover:text-white p-2 py-4 cursor-pointer transition hover:transition-all">
-                          <Link to="/press" className="text-md text-blue-900">
+                        <li className="relative block cursor-pointer transition hover:transition-all">
+                          <Link to="/press" className=" relative flex items-center text-md text-blue-900 hover:bg-blue-500 hover:text-white p-2 py-4 cursor-pointer transition hover:transition-all">
                             Press
                           </Link>
                         </li>
-                        <li className="hover:bg-blue-500 hover:text-white p-2 py-4 cursor-pointer transition hover:transition-all">
-                          <Link to="/gallery" className="text-md text-blue-900">
+                        <li className="relative block cursor-pointer transition hover:transition-all">
+                          <Link to="/gallery" className=" relative flex items-center text-md text-blue-900 hover:bg-blue-500 hover:text-white p-2 py-4 cursor-pointer transition hover:transition-all">
                             Gallery
                           </Link>
                         </li>
-                        <li className="hover:bg-blue-500 hover:text-white p-2 py-4 cursor-pointer transition hover:transition-all">
-                          <Link to="/blogs" className="text-md text-blue-900">
+                        <li className="relative block cursor-pointer transition hover:transition-all">
+                          <Link to="/blogs" className=" relative flex items-center text-md text-blue-900 hover:bg-blue-500 hover:text-white p-2 py-4 cursor-pointer transition hover:transition-all">
                             Blogs
                           </Link>
                         </li>
@@ -137,7 +158,7 @@ function Header() {
                       to="/results"
                       className={({ isActive }) =>
                         isActive
-                          ? "active-link bg-blue-900 text-white text-md font-bold px-2 py-4"
+                          ? "active-link text-white text-md font-bold px-2 py-4"
                           : "flex grow-1 justify-center text-md font-bold text-blue-900 px-2 py-4 hover:bg-blue-900 hover:text-white"
                       }
                     >
@@ -149,7 +170,7 @@ function Header() {
                       to="/contact"
                       className={({ isActive }) =>
                         isActive
-                          ? "active-link bg-blue-900 text-white text-md font-bold px-2 py-4"
+                          ? "active-link text-white text-md font-bold px-2 py-4"
                           : "flex grow-1 justify-center text-md font-bold text-blue-900 px-2 py-4 hover:bg-blue-900 hover:text-white"
                       }
                     >
@@ -298,7 +319,7 @@ function Header() {
                     <ul className={issubOpen ? "show-menu" : "hidden"}>
                       <li className="p-2 pb-1">
                         <Link
-                          to="/board"
+                          to="/boardmembers"
                           className="text-blue-900 text-md font-medium uppercase"
                         >
                           Board of Members

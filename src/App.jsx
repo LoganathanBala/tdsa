@@ -4,7 +4,7 @@ import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import Header from "./assets/inc/Header";
 import Contact from './assets/pages/Contact';
 import About from './assets/pages/About';
-import Board from './assets/pages/Board';
+import BoardMembers  from './assets/pages/BoardMembers';
 import Members from './assets/pages/Members';
 import Gallery from './assets/pages/Gallery';
 import Press from './assets/pages/Press';
@@ -21,7 +21,7 @@ function App() {
       <Routes>
         <Route path="/" element={<Home />} /> 
         <Route path="/about" element={<About />} /> 
-        <Route path="/board" element={<Board />} /> 
+        <Route path="/boardmembers" element={<BoardMembers />} /> 
         <Route path="/members" element={<Members />} /> 
         <Route path="/gallery" element={<Gallery />} /> 
          <Route path="/blogs" element={<Blogs />} /> 

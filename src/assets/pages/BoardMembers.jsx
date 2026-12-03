@@ -1,0 +1,411 @@
+import DotGrid from "../../components/DotGrid";
+import Header from "../inc/Header";
+import Footer from "../inc/Footer";
+import userImg from "../images/user.png";
+import Loganathan from "../images/tamilvel-master.png";
+import ShinyText from "../../components/ShinyText";
+import President from "../images/Poorna_Pushkala.png";
+
+function BoardMembers() {
+  return (
+    <>
+      <Header />
+
+      {/* <div className="bg-blue-900 opacity-90 relative mt-24 bg-contain h-48 sm:h-[420px] sm:mt-28 sm:bg-cover">  
+        <div className="relative w-full flex justify-start items-center flex-col pt-[12%]">
+              <h1 className="text-white text-2xl font-extrabold uppercase lg:text-5xl md:text-2xl  pb-4 text-shadow-lg/30">
+                Trichirappalli District Board of Mememers
+              </h1>             
+        </div>
+      </div>    */}
+      <div className="relative bg-blue-900 mt-24 bg-contain h-56 sm:h-105 sm:mt-28 sm:bg-cover">
+        <div className="about-banner w-full "></div>
+        <div className="relative min-h-50 flex items-center justify-center align-middle md:min-h-100 md:items-center">
+          <h1 className="text-white text-center pt-10 leading-10 text-2xl font-extrabold uppercase lg:text-5xl md:text-4xl text-shadow-lg/30 md:leading-16">
+            Trichirappalli District Silambatta Kazhgam <br /> Board of Mememers
+          </h1>
+        </div>
+      </div>
+
+      {/* Leadership TEAM */}
+        <div className="bg-gray-100 container pb-80">
+        <ShinyText
+          text="Leadership TEAM"
+          speed={1.8}
+          delay={0.5}
+          color="#1c398e"
+          shineColor="#000000"
+          spread={90}
+          direction="left"
+          yoyo={false}
+          pauseOnHover
+          disabled={false}
+          className="font-extrabold text-5xl flex justify-center pb-10 pt-15 uppercase"
+        />
+        <div className="container relative w-full flex gap-10 flex-col justify-center flex-wrap mt-5 pb-10 md:flex-row">
+          <div className="w-full flex flex-col items-center p-2 border-2 border-blue-900 rounded-md md:w-[31%]">
+            <div className="w-3/4 pt-5">
+              <img src={userImg} alt="" />
+            </div>
+            <div className="text-center text-blue-900 my-5">
+              <h4 className="text-2xl font-extrabold">
+                M.Vijayaraj
+                <sub className="font-bold text-xs top-0 pl-1">B.A., B.L, M.L.,</sub>
+              </h4>
+              <h6 className="font-medium">President, TDSK</h6>
+            </div>
+          </div>
+          <div className="w-full flex flex-col items-center p-2 border-2 border-blue-900 rounded-md md:w-[31%]">
+            <div className="w-3/4 pt-5">
+              <img src={userImg} alt="" />
+            </div>
+            <div className="text-center text-blue-900 my-5">
+              <h4 className="text-2xl font-extrabold">
+                S.Senthil Kuamr
+                <sub className="font-bold text-xs top-0 pl-1">M.Com</sub>
+              </h4>
+              <h6 className="font-medium">Secretary, TDSK</h6>
+            </div>
+          </div>
+          <div className="w-full flex flex-col items-center p-2 border-2 border-blue-900 rounded-md md:w-[31%]">
+            <div className="w-3/4 pt-5">
+              <img src={userImg} alt="" />
+            </div>
+            <div className="text-center text-blue-900 my-5">
+              <h4 className="text-2xl font-extrabold">
+                V.Hari Kumar
+                <sub className="font-bold text-xs top-0 pl-1">B.Com</sub>
+              </h4>
+              <h6 className="font-medium">Treasurer, TDSK</h6>
+            </div>
+          </div>
+        </div>
+
+      {/* Core Leadership Team */}
+        <ShinyText
+          text="Core Leadership Team"
+          speed={1.8}
+          delay={0.5}
+          color="#1c398e"
+          shineColor="#000000"
+          spread={90}
+          direction="left"
+          yoyo={false}
+          pauseOnHover
+          disabled={false}
+          className="font-extrabold text-5xl flex justify-center py-5 mt-10 uppercase"
+        />
+        <div className="container relative w-full flex gap-5 flex-col justify-start flex-wrap mt-10 md:flex-row">
+          <div className="w-full flex flex-col items-center p-2 border-2 border-blue-900 rounded-md md:w-[23%]">
+            <div className="w-3/4 pt-5">
+              <img src={userImg} alt="" />
+            </div>
+            <div className="text-center text-blue-900 my-5">
+              <h4 className="text-2xl font-extrabold">G.N.Shanmuga Sundaram</h4>
+              <h6 className="font-medium">Vice President</h6>
+            </div>
+          </div>
+          <div className="w-full flex flex-col items-center p-2 border-2 border-blue-900 rounded-md md:w-[23%]">
+            <div className="w-3/4 pt-5">
+              <img src={userImg} alt="" />
+            </div>
+            <div className="text-center text-blue-900 my-5">
+              <h4 className="text-2xl font-extrabold">B.Manikandan</h4>
+              <h6 className="font-medium">Joint Secretary</h6>
+            </div>
+          </div> 
+
+          <div className="w-full flex flex-col items-center p-2 border-2 border-blue-900 rounded-md md:w-[23%]">
+            <div className="w-3/4 pt-5">
+              <img src={userImg} alt="" />
+            </div>
+            <div className="text-center text-blue-900 my-5 relative">
+              <h4 className="realtive text-2xl font-extrabold">
+                N.Lokeshwaran
+                <sub className="font-bold text-xs top-0 pl-1">
+                  B.A., M.Ped.,
+                </sub>
+              </h4>
+              <h6 className="font-medium">Assistant Joint Secretary</h6>
+            </div>
+          </div>  
+
+          <div className="w-full flex flex-col items-center p-2 border-2 border-blue-900 rounded-md md:w-[23%]">
+            <div className="w-3/4 pt-5">
+              <img src={userImg} alt="" />
+            </div>
+            <div className="text-center text-blue-900 my-5 relative">
+              <h4 className="realtive text-2xl font-extrabold">
+                S.Manikandan
+                <sub className="font-bold text-xs top-0 pl-1">
+                  B.Sc., B.Pd.,
+                </sub>
+              </h4>
+              <h6 className="font-medium">Joint Secretary</h6>
+            </div>
+          </div>
+                
+          
+        </div>
+
+        {/* Tournament Team Members */}
+          <ShinyText
+            text="Tournament Team"
+            speed={1.8}
+            delay={0.5}
+            color="#1c398e"
+            shineColor="#000000"
+            spread={90}
+            direction="left"
+            yoyo={false}
+            pauseOnHover
+            disabled={false}
+            className="font-extrabold text-5xl flex justify-center py-5 mt-10 uppercase"
+          />
+          <div className="container relative w-full flex gap-5 flex-col justify-start flex-wrap mt-10 md:flex-row">
+            <div className="w-full flex flex-col items-center p-2 border-2 border-blue-900 rounded-md md:w-[23%]">
+              <div className="w-3/4 pt-5">
+                <img src={userImg} alt="" />
+              </div>
+              <div className="text-center text-blue-900 my-5">
+                <h4 className="text-2xl font-extrabold">
+                  S.Gopalakirshnan
+                  <sub className="font-bold text-xs top-0 pl-1">B.E., DME</sub>
+                </h4>
+                <h6 className="font-medium">Chief Tournament Director</h6>
+              </div>
+            </div> 
+            <div className="w-full flex flex-col items-center p-2 border-2 border-blue-900 rounded-md md:w-[23%]">
+              <div className="w-3/4 pt-5">
+                <img src={userImg} alt="" />
+              </div>
+              <div className="text-center text-blue-900 my-5 relative">
+                <h4 className="realtive text-2xl font-extrabold">
+                  S.S.Tamilselvi
+                </h4>
+                <h6 className="font-medium">Tournament Director</h6>
+              </div>
+            </div>         
+            <div className="w-full flex flex-col items-center p-2 border-2 border-blue-900 rounded-md md:w-[23%]">
+              <div className="w-3/4 pt-5">
+                {/* <img className="rounded-full border-2 border-blue-900" src={Loganathan} alt="B.Loganathan" /> */}
+                <img src={userImg} alt="" />
+              </div>
+              <div className="text-center text-blue-900 my-5 relative">
+                <h4 className="realtive text-2xl font-extrabold">
+                  B.Loganathan
+                  <sub className="font-bold text-xs top-0 pl-1">B.Sc., MCA, B.Ed.,</sub>
+                </h4>
+                <h5 className="font-medium">State Flyuing Squard - TNSA</h5>
+                <h6 className="font-medium">Tournament Director</h6>
+              </div>
+            </div>  
+            <div className="w-full flex flex-col items-center p-2 border-2 border-blue-900 rounded-md md:w-[23%]">
+              <div className="w-3/4 pt-5">
+                <img src={userImg} alt="" />
+              </div>
+              <div className="text-center text-blue-900 my-5 relative">
+                <h4 className="realtive text-2xl font-extrabold">
+                  E.Gopiraj
+                  <sub className="font-bold text-xs top-0 pl-1">B.E.,</sub>
+                </h4>
+                <h6 className="font-medium">Tournament Director</h6>
+              </div>
+            </div>
+            
+          </div>
+
+          {/* Inforamtion Technology Team Members */}
+          <ShinyText
+            text="Inforamtion Technology Team"
+            speed={1.8}
+            delay={0.5}
+            color="#1c398e"
+            shineColor="#000000"
+            spread={90}
+            direction="left"
+            yoyo={false}
+            pauseOnHover
+            disabled={false}
+            className="font-extrabold text-5xl flex justify-center py-5 mt-10 uppercase"
+          />
+          <div className="container relative w-full flex gap-5 flex-col justify-start flex-wrap mt-10 md:flex-row">
+            <div className="w-full flex flex-col items-center p-2 border-2 border-blue-900 rounded-md md:w-[23%]">
+              <div className="w-3/4 pt-5">
+                <img src={userImg} alt="" />
+              </div>
+              <div className="text-center text-blue-900 my-5">
+                <h4 className="text-2xl font-extrabold">
+                  P.Boobesh Kumar
+                  <sub className="font-bold text-xs top-0 pl-1">
+                    M.Sc., B.Ed.,
+                  </sub>
+                </h4>
+                <h5 className="font-medium">State Flyuing Squard - TNSA</h5>
+                <h6 className="font-medium">IT Wing Secretary</h6>
+              </div>
+            </div>
+            <div className="w-full flex flex-col items-center p-2 border-2 border-blue-900 rounded-md md:w-[23%]">
+              <div className="w-3/4 pt-5">
+                <img src={userImg} alt="" />
+              </div>
+              <div className="text-center text-blue-900 my-5 relative">
+                <h4 className="realtive text-2xl font-extrabold">
+                  S.Saravanan
+                  <sub className="font-bold text-xs top-0 pl-1">MCA.,</sub>
+                </h4>
+                <h6 className="font-medium">Joint Secretary IT Wing</h6>
+              </div>
+            </div>
+            <div className="w-full flex flex-col items-center p-2 border-2 border-blue-900 rounded-md md:w-[23%]">
+              <div className="w-3/4 pt-5">
+                <img src={userImg} alt="" />
+              </div>
+              <div className="text-center text-blue-900 my-5 relative">
+                <h4 className="realtive text-2xl font-extrabold">
+                  Mr.Kerthi Varman
+                  <sub className="font-bold text-xs top-0 pl-1">BCA</sub>
+                </h4>
+                <h6 className="font-medium">Members</h6>
+              </div>
+            </div>
+            <div className="w-full flex flex-col items-center p-2 border-2 border-blue-900 rounded-md md:w-[23%]">
+              <div className="w-3/4 pt-5">
+                <img src={userImg} alt="" />
+              </div>
+              <div className="text-center text-blue-900 my-5 relative">
+                <h4 className="realtive text-2xl font-extrabold">
+                  Mr.Akash 
+                  <sub className="font-bold text-xs top-0 pl-1">B.Sc.,</sub>
+                </h4>
+                <h6 className="font-medium">Members</h6>
+              </div>
+            </div>
+            
+          </div>
+
+          {/* Unity Team Members */}
+          <ShinyText
+            text="Unity Team"
+            speed={1.8}
+            delay={0.5}
+            color="#1c398e"
+            shineColor="#000000"
+            spread={90}
+            direction="left"
+            yoyo={false}
+            pauseOnHover
+            disabled={false}
+            className="font-extrabold text-5xl flex justify-center py-5 mt-10 uppercase"
+          />
+          <div className="container relative w-full flex gap-5 flex-col justify-start flex-wrap mt-10 md:flex-row">
+            <div className="w-full flex flex-col items-center p-2 border-2 border-blue-900 rounded-md md:w-[23%]">
+              <div className="w-3/4 pt-5">
+                <img src={userImg} alt="" />
+              </div>
+              <div className="text-center text-blue-900 my-5 relative">
+                <h4 className="realtive text-2xl font-extrabold">
+                  P.Umarani
+                  <sub className="font-bold text-xs top-0 pl-1">B.Com</sub>
+                </h4>
+                <h6 className="font-medium">Women's Team Secretary</h6>
+              </div>
+            </div>
+            <div className="w-full flex flex-col items-center p-2 border-2 border-blue-900 rounded-md md:w-[23%]">
+              <div className="w-3/4 pt-5">
+                <img src={userImg} alt="" />
+              </div>
+              <div className="text-center text-blue-900 my-5 relative">
+                <h4 className="realtive text-2xl font-extrabold">
+                  J.Manikandan
+                  <sub className="font-bold text-xs top-0 pl-1"></sub>
+                </h4>
+                <h6 className="font-medium">Youth Team Secretary</h6>
+              </div>
+            </div>
+            <div className="w-full flex flex-col items-center p-2 border-2 border-blue-900 rounded-md md:w-[23%]">
+              <div className="w-3/4 pt-5">
+                <img src={userImg} alt="" />
+              </div>
+              <div className="text-center text-blue-900 my-5 relative">
+                <h4 className="realtive text-2xl font-extrabold">
+                  G.Akash
+                  <sub className="font-bold text-xs top-0 pl-1">BCA</sub>
+                </h4>
+                <h6 className="font-medium">Student Union Secretary</h6>
+              </div>
+            </div>
+            
+            <div className="w-full flex flex-col items-center p-2 border-2 border-blue-900 rounded-md md:w-[23%]">
+              <div className="w-3/4 pt-5">
+                <img src={userImg} alt="" />
+              </div>
+              <div className="text-center text-blue-900 my-5 relative">
+                <h4 className="realtive text-2xl font-extrabold">
+                  M.Vairavel
+                  <sub className="font-bold text-xs top-0 pl-1"></sub>
+                </h4>
+                <h6 className="font-medium">Welfare Government Schemes</h6>
+              </div>
+            </div>
+          </div>
+
+          {/* Curltural Team Members */}
+          <ShinyText
+            text="Curltural Team"
+            speed={1.8}
+            delay={0.5}
+            color="#1c398e"
+            shineColor="#000000"
+            spread={90}
+            direction="left"
+            yoyo={false}
+            pauseOnHover
+            disabled={false}
+            className="font-extrabold text-5xl flex justify-center py-5 mt-10 uppercase"
+          />
+          <div className="container relative w-full flex gap-5 flex-col justify-start flex-wrap mt-10 mb-20 md:flex-row">
+            <div className="w-full flex flex-col items-center p-2 border-2 border-blue-900 rounded-md md:w-[23%]">
+              <div className="w-3/4 pt-5">
+                <img src={userImg} alt="" />
+              </div>
+              <div className="text-center text-blue-900 my-5 relative">
+                <h4 className="realtive text-2xl font-extrabold">B.Saravanan</h4>
+                <h6 className="font-medium">Group Event Secretary</h6>
+              </div>
+            </div>
+            <div className="w-full flex flex-col items-center p-2 border-2 border-blue-900 rounded-md md:w-[23%] ">
+              <div className="w-3/4 pt-5">
+                <img src={userImg} alt="" />
+              </div>
+              <div className="text-center text-blue-900 my-5 relative">
+                <h4 className="realtive text-2xl font-extrabold">
+                  R.Janakiraman
+                </h4>
+                <h6 className="font-medium">
+                  Organizer
+                </h6>
+              </div>
+            </div>
+                       
+            <div className="w-full flex flex-col items-center p-2 border-2 border-blue-900 rounded-md md:w-[23%]">
+              <div className="w-3/4 pt-5">
+                <img src={userImg} alt="" />
+              </div>
+              <div className="text-center text-blue-900 my-5 relative">
+                <h4 className="realtive text-2xl font-extrabold">
+                  M.Vairavel
+                  <sub className="font-bold text-xs top-0 pl-1"></sub>
+                </h4>
+                <h6 className="font-medium">Welfare Government Schemes</h6>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      <Footer />
+    </>
+  );
+}
+
+export default BoardMembers;
