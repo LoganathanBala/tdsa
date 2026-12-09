@@ -1,7 +1,7 @@
 import Header from "../inc/Header";
 import Footer from "../inc/Footer";
 import React, { useRef, useState } from "react";
-import emailjs from "@emailjs/browser";
+// import emailjs from "@emailjs/browser";
 
 const Contact = () => {
   const form = useRef();

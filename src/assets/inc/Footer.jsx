@@ -8,14 +8,13 @@ function Footer() {
             <div className="text-xl font-bold text-white pb-2 sm:text-lg">
                 Get in touch
             </div>
-            <div className="flex items-start gap-1 text-white">
+            <div className="flex items-start flex-col gap-1 text-white">
                 <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
                     <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z" />
                     <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1 1 15 0Z" />
                 </svg>
-                <p>SRI BHARATHA KALA ACADEMY<br />
-                  #17/C, Gandhi Road, Devi Talkies,<br /> Opposite Aswin Sweets,<br /> Srirangam, Trichy - 620 003.                               
-                </p>
+                <p>10/20, South Lakhsmipuram, <br /> Manapparai, Trichy - 621306</p>
+                <p>Contact No. : <a href="tel:+91 9940569780">+91-9940569780</a></p>
             </div>
         </div>
         <div className="footer-menu w-full flex flex-col px-4 sm:w-1/3">
