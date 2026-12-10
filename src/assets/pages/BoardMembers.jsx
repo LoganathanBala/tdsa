@@ -42,7 +42,7 @@ function BoardMembers() {
           disabled={false}
           className="font-extrabold text-5xl flex justify-center pb-10 pt-15 uppercase"
         />
-        <div className="container relative w-full flex gap-10 flex-col justify-center flex-wrap mt-5 pb-10 md:flex-row">
+        <div className="container relative w-full flex gap-10 flex-col justify-center flex-wrap mt-5 pb-10 md:flex-row md:gap-5">
           <div className="w-full flex flex-col items-center p-2 border-2 border-blue-900 rounded-md md:w-[31%]">
             <div className="w-3/4 pt-5">
               <img src={userImg} alt="" />
