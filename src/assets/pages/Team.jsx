@@ -144,10 +144,10 @@ const Team = () => {
                 <li>{clubList.branch3 ? clubList.branch3 : 'Branch 3'}</li>
               </ul>
             </div>
-            <div className="social-media flex flex-col gap-2 w-3/4 items-start pl-50 align-middle">          
-                <p>Facebook:<a className="text-blue-500 hover:underline" href={clubList.facebook ? clubList.facebook : '#'} target="_blank" rel="noopener noreferrer"> Link</a></p>
-                <p>Instagram:<a className="text-blue-500 hover:underline" href={clubList.instagram ? clubList.instagram : '#'} target="_blank" rel="noopener noreferrer"> Link</a></p>
-                <p>Youtube:<a className="text-blue-500 hover:underline" href={clubList.youtube ? clubList.youtube : '#'} target="_blank" rel="noopener noreferrer"> Link</a></p>
+            <div className="social-media flex flex-col gap-2 w-3/4 items-start pl-50 align-middle md:flex-row">          
+                <p><a className="text-blue-500 hover:underline" href={clubList.facebook ? clubList.facebook : '#'} target="_blank" rel="noopener noreferrer"> Facebook</a></p>
+                | <p><a className="text-blue-500 hover:underline" href={clubList.instagram ? clubList.instagram : '#'} target="_blank" rel="noopener noreferrer"> Instagram</a></p>
+                | <p><a className="text-blue-500 hover:underline" href={clubList.youtube ? clubList.youtube : '#'} target="_blank" rel="noopener noreferrer"> Youtube</a></p>
             </div>
             </div>
           </div>  
