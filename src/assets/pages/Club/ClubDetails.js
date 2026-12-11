@@ -583,8 +583,11 @@ bannerImg: '',
   instagram: 'https://www.instagram.com/tamilvel.silambakoodam/',
   youtube: 'https://www.youtube.com/@Tamilvel_Silambamkoodam',
   branch1: 'Ramakirshana Middle School, Puthur, Trichy',
+  branch1link: 'https://maps.app.goo.gl/TTCbmabWmvU3Jv959',
   branch2: 'Samudhaya koodam, Nachikurichy, Trichy',
+  branch2link: 'https://goo.gl/maps/1k5Z6g7Q2v8y9F3A9',
   branch3: 'LMS Elementary School, Chunabukarenpatti, Trichy',  
+  branch3link: 'https://goo.gl/maps/1k5Z6g7Q2v8y9F3A9',
 
 },{
   id: 26,
