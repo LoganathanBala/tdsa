@@ -2,9 +2,9 @@ import DotGrid from "../../components/DotGrid";
 import Header from "../inc/Header";
 import Footer from "../inc/Footer";
 import userImg from "../images/user.png";
-import Loganathan from "../images/tamilvel-master.png";
+// import Loganathan from "../images/tamilvel-master.png";
 import ShinyText from "../../components/ShinyText";
-import President from "../images/Poorna_Pushkala.png";
+// import President from "../images/Poorna_Pushkala.png";
 
 function BoardMembers() {
   return (

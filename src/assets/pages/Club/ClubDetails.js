@@ -1,3 +1,52 @@
+// Master Images Imports
+
+// import AgathiyarMani from "";
+// import AyngaranVinodh from "";
+// import BailvanJanakiraman from "";
+// import BharathiSethupathi from "";
+// import DynamicUmarani from "";  
+// import EverestThangavelu from "";
+// import GuruKirthika from "";
+// import JothivelSakthivel from "";
+// import KarthickSathya from "";
+// import MuthamizhSaravanan from "";
+// import NallukuthiyarSaravanan from "";
+// import LVeerappanLogeshvaran from "";
+// import MellurDhanabal from "";
+// import MinnalVairavel from "";
+// import NanbargalShanmugasundaram from "";
+// import PorkalaiVignesh from "";
+// import SevVelVijaykumar from "";
+// import SouthIndianManikandan from "";
+// import SriAmmanAakash from "";
+// import SriAnginayaVaratharajan from "";
+// import SriMaruthiGurusamy from "";
+// import SuruliAndavarKameshwaran from "";
+// import SSThangavelTamilselvi from "";
+// import TamilanKarthickRaghunath from "";
+import TamilvelLoganathan from "../../images/loganathan-tamilvel-silambakoodam.png";
+// import ThaikalaiSubramani from "";
+// import VeeraguruSaravanaBawa from "";
+// import VetriChinthanaiSelvan from "";
+// import VelanMoulin from "";
+// import VelavanLoganathan from "";
+// import VengaiVeeranManikandan from "";
+// import VivekananthaAgathishwaran from "";
+// import UthamarkovilPrasanna from "";
+// import YuthakaviBoobashKumar from "";
+
+// Female Coach Images Imports
+import TamilvelDurga from "../../images/durga-tamilvel-silambakoodam.png";
+
+// Male Coach Images Imports
+import TamilvelGowthaman from "../../images/gowthaman-tamilvel-silambakoodam.png";
+
+
+// Hero Section Images Imports
+
+// About Image Imports
+
+
 export const clubpeople = [{
   id: 0,
   clubname: 'Agathiyar Silamba koodam',
@@ -501,15 +550,15 @@ bannerImg: '',
   id: 25,
   clubname: 'Tamilvel Silamba Koodam',
 
-  masterimageId: '/src/assets/images/tamilvel-master.png',   
+  masterimageId: TamilvelLoganathan,   
   mastername: 'B.Loganathan',
   masterQulification: 'B.Sc., MCA, B.Ed.',
 
-  fmaleimageId: '/src/assets/images/tamilvel-female-coach.png',
+  fmaleimageId: TamilvelDurga,
   femalecocah: 'R.Durga',
   femaleQulification: 'MBA',
 
-  maleimageId :'/src/assets/images/tamilvel-male-coach.png',
+  maleimageId : TamilvelGowthaman,
   malecoach: 'S.Gowthaman',
   maleQulfiacation: 'B.Sc.,',
 
@@ -521,8 +570,8 @@ bannerImg: '',
   studentsTrained: '40',
   awardsReceived: '3',
 
-  clubLogo: '/src/assets/images/logos/tamilvel-silambakoodam.png',
-  bannerImg: '/src/assets/images/banners/tamilvel-silambakoodam-banner.jpg',
+  clubLogo: '../src/assets/images/logo/tamilvel-silambakoodam.png',
+  bannerImg: '../src/assets/images/banners/tamilvel-silambakoodam-banner.jpg',
   address: 'No. 1, Naidu Store, North Muthuraja Street, Puthur, Trichy - 620017, Tamil Nadu, India',
   facebook: 'https://www.facebook.com/tamilvelsilambam/',
   instagram: 'https://www.instagram.com/tamilvel.silambakoodam/',
