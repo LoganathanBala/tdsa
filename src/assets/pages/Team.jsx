@@ -93,7 +93,8 @@ const Team = () => {
             </div>
 
             <div className="flex flex-col items-center justify-between gap-10 w-full mt-15 mb-5 md:flex-row lg:flex-row">
-              <div className="w-full bg-linear-to-tl from-white-500 to-blue-900 h-96 md:w-1/2">            
+              <div className="w-full bg-linear-to-tl from-white-500 to-blue-900 h-96 rounded-2xl md:w-1/2">  
+              <img className="w-full h-full object-cover rounded-2xl" src= {clubList.aboutImg ? clubList.aboutImg : userImg} alt={clubList.clubname} />          
               </div>
               <div className="w-full text-center md:w-1/2 md:text-left">
                 <h3 className="text-4xl font-bold text-blue-950 pb-4 capitalize">
@@ -107,19 +108,19 @@ const Team = () => {
 
             <div className="p-10 rounded-lg flex bg-blue-950 w-full mt-15 flex-wrap justify-center md:flex-row">
               <div className="flex justify-center items-center w-1/4 flex-col">
-                <h4 className="text-5xl font-bold text-white">10+</h4>
+                <h4 className="text-5xl font-bold text-white">{clubList.totalPlayers}</h4>
                 <h6 className="text-md font-semibold text-white">Total Players</h6>
               </div>
               <div className="flex justify-center items-center w-1/4 flex-col">
-                <h4 className="text-5xl font-bold text-white">8+</h4>
+                <h4 className="text-5xl font-bold text-white">{clubList.experience}+</h4>
                 <h6 className="text-md font-semibold text-white">Experience</h6>
               </div>
               <div className="flex justify-center items-center w-1/4 flex-col">
-              <h4 className="text-5xl font-bold text-white">20+</h4>
+              <h4 className="text-5xl font-bold text-white">{clubList.studentsTrained}+</h4>
                 <h6 className="text-md font-semibold text-white">Students Trained</h6>
               </div>
               <div className="flex justify-center items-center w-1/4 flex-col">
-              <h4 className="text-5xl font-bold text-white">5+</h4>
+              <h4 className="text-5xl font-bold text-white">{clubList.awardsReceived}+</h4>
                 <h6 className="text-md font-semibold text-white">Awards Recevied</h6>
               </div>
             </div>

@@ -24,7 +24,7 @@
 // import SuruliAndavarKameshwaran from "";
 // import SSThangavelTamilselvi from "";
 // import TamilanKarthickRaghunath from "";
-import TamilvelLoganathan from "../../images/loganathan-tamilvel-silambakoodam.png";
+import TamilvelLoganathan from "../../images/masters/loganathan-tamilvel-silambakoodam.png";
 // import ThaikalaiSubramani from "";
 // import VeeraguruSaravanaBawa from "";
 // import VetriChinthanaiSelvan from "";
@@ -36,15 +36,21 @@ import TamilvelLoganathan from "../../images/loganathan-tamilvel-silambakoodam.p
 // import YuthakaviBoobashKumar from "";
 
 // Female Coach Images Imports
-import TamilvelDurga from "../../images/durga-tamilvel-silambakoodam.png";
+import TamilvelDurga from "../../images/female-coach/durga-tamilvel-silambakoodam.png";
 
 // Male Coach Images Imports
-import TamilvelGowthaman from "../../images/gowthaman-tamilvel-silambakoodam.png";
+import TamilvelGowthaman from "../../images/male-coach/gowthaman-tamilvel-silambakoodam.png";
 
 
 // Hero Section Images Imports
+import TamilvelBanner from "../../images/hero/tamilvel-silambakoodam-banner.jpg";
 
 // About Image Imports
+import TamilvelAbout from "../../images/about/tamilvel-silambakoodam-about.jpg";
+
+
+// Club Logo Images Imports
+import TamilvelLogo from "../../images/logo/tamilvel-silambakoodam.png";
 
 
 export const clubpeople = [{
@@ -562,16 +568,16 @@ bannerImg: '',
   malecoach: 'S.Gowthaman',
   maleQulfiacation: 'B.Sc.,',
 
-  aboutImg: '', 
-  aboutContent: 'spaceflight calculations',
-
+  aboutImg: TamilvelAbout, 
+  aboutContent: 'Tamilvel Silambakoodam is dedicated to preserving and promoting the ancient Tamil martial art of Silambam. We provide professional training in Traditional and Sports Silambam for children, youth, and adults, focusing on physical fitness, self-defence, discipline, confidence, and cultural values. With experienced coaching and structured training, we encourage students to develop their skills, participate in competitions, and achieve excellence while keeping our rich Tamil heritage alive.Our Motto: Preserving Tradition, Building Strength, Creating Champions! Tamilvel Silambakoodam – Where Tradition Meets Excellence!', 
+  
   totalPlayers: '150',
   experience: '20',
   studentsTrained: '40',
-  awardsReceived: '3',
+  awardsReceived: '15',
 
-  clubLogo: '../src/assets/images/logo/tamilvel-silambakoodam.png',
-  bannerImg: '../src/assets/images/banners/tamilvel-silambakoodam-banner.jpg',
+  clubLogo: TamilvelLogo,
+  bannerImg: TamilvelBanner,
   address: 'No. 1, Naidu Store, North Muthuraja Street, Puthur, Trichy - 620017, Tamil Nadu, India',
   facebook: 'https://www.facebook.com/tamilvelsilambam/',
   instagram: 'https://www.instagram.com/tamilvel.silambakoodam/',
