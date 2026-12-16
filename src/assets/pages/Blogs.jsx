@@ -1,6 +1,7 @@
 import DotGrid from "../../components/DotGrid";
 import Header from "../inc/Header";
 import Footer from "../inc/Footer";
+import StarBorder from "../../components/StarBorder";
 
 function Blogs() {
   return (
@@ -17,8 +18,8 @@ function Blogs() {
       </div>
 
       <div className="container flex gap-10 my-10 flex-col md:flex-row">
-        <div className="w-full bg-linear-to-tl from-white-500 to-blue-900 h-96 md:w-1/4"></div>
-        <div className="w-full md:w-3/4 flex flex-col  items-center justify-center md:items-start">
+        <div className="w-full bg-linear-to-tl from-white-500 to-blue-900 h-96 md:w-1/2"></div>
+        <div className="w-full md:w-1/2 flex flex-col  items-center justify-center md:items-start">
           <h4 className="text-center font-bold text-3xl mb-2 md:text-left">
             The History of Tamil Nadu Silambattam Association and Its
             Contribution to My Life
@@ -35,11 +36,24 @@ function Blogs() {
             rel="noopener noreferrer"
             className="mr-auto ml-auto w-full text-left mt-8"
           >
-            <button className="bg-sky-500 rounded-md text-white font-medium px-8 py-2 cursor-pointer transition hover:bg-blue-950">
+            <StarBorder
+              color="#fff"
+              trailColor="#fff"
+              duration={4}
+              direction="clockwise"
+              stars={1}
+              trailLength={0.3}
+              thickness={1}
+              radius={12}
+              glow={0.6}
+              hover="lap"
+              sparkle={false}
+              clickPulse
+              className="rounded-md text-white font-bold text-lg"
+            >
               Read More
-            </button>
+            </StarBorder>
           </a>
-
         </div>
       </div>
 

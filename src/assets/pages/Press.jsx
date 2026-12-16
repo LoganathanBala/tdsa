@@ -3,6 +3,7 @@ import Header from "../inc/Header";
 import Footer from "../inc/Footer";
 import PressImg from "../images/press/42-state-match.jpg";
 import PressGilrsImg from "../images/press/42-state-match-girls.jpg";
+import StarBorder from "../../components/StarBorder";
 
 function Press() {
   return (
@@ -33,15 +34,15 @@ function Press() {
         </a>
         <div className="w-full md:w-1/2 flex flex-col items-center justify-center md:items-start">
           <h4 className="text-left font-bold text-3xl mb-2">
-            மாநில சிலம்பாட்டம்: திருச்சி வீரர்கள் இரட்டைச் சாம்பியன் பட்டம்
-            வென்று சாதனை!
+            State-Level Silambam Championship: Trichy Athletes Achieve a Double
+            Championship Victory!
           </h4>
           <p className="w-full font-medium text-center md:text-justify">
-            தமிழ்நாடு சிலம்பாட்டக் கழகத்தின் சார்பில், சிலம்பாட்டத் தந்தை
-            டாக்டர் எம். ராஜேந்திரன் ஐஏஎஸ் ஆலோசனை மற்றும் வழிகாட்டுதலின்படி,
-            42-வது தமிழ்நாடு மாநில அளவிலான சிலம்பாட்ட சாம்பியன்ஷிப் போட்டி –
-            2026 கடந்த நவம்பர் 27, 28 , 29 தேதிகளில் நாமக்கல் ஸ்பைரோ பிரைம்
-            பப்ளிக் பள்ளியில் நடந்தது.
+            The 42nd Tamil Nadu State-Level Silambam Championship – 2026,
+            organized by the Tamil Nadu Silambatta Kazhagam under the advice and
+            guidance of Silambam Father Dr. M. Rajendran, IAS, was held on
+            November 27, 28, and 29, 2026, at Spiro Prime Public School,
+            Namakkal.
           </p>
           <p className="font-bold text-sm pt-2"> Thanks for e Tamil News</p>
           <a
@@ -50,9 +51,23 @@ function Press() {
             rel="noopener noreferrer"
             className="mr-auto ml-auto w-full text-left mt-8"
           >
-            <button className="bg-sky-500 rounded-md text-white font-medium px-8 py-2 cursor-pointer transition hover:bg-blue-950">
+            <StarBorder
+              color="#fff"
+              trailColor="#fff"
+              duration={4}
+              direction="clockwise"
+              stars={1}
+              trailLength={0.3}
+              thickness={1}
+              radius={12}
+              glow={0.6}
+              hover="lap"
+              sparkle={false}
+              clickPulse
+              className="rounded-md text-white font-bold text-lg"
+            >
               Read More
-            </button>
+            </StarBorder>
           </a>
         </div>
       </div>
@@ -72,26 +87,43 @@ function Press() {
         </a>
         <div className="w-full md:w-1/2 flex flex-col items-center justify-center md:items-start">
           <h4 className="text-left font-bold text-3xl mb-2">
-            42-வது மாநில சிலம்பாட்ட போட்டியில் 44 பதக்கங்கள்: திருச்சி மாவட்ட
-            வீரர்கள் இரட்டைச் சாம்பியன் பட்டம் வென்று சாதனை
+            42nd State-Level Silambam Championship: Trichy District Athletes Win
+            44 Medals and Achieve a Double Championship Victory!
           </h4>
           <p className="w-full font-medium text-center md:text-justify">
-            தமிழ்நாடு சிலம்பாட்டக் கழகத்தின் சார்பில், சிலம்பாட்டத் தந்தை
-            டாக்டர் எம்.ராஜேந்திரன் ஐஏஎஸ் ஆலோசனை மற்றும் வழிகாட்டுதலின்படி,
-            42-வது தமிழ்நாடு மாநில அளவிலான சிலம்பாட்ட சாம்பியன்ஷிப் போட்டி –
-            2026 கடந்த நவம்பர் 27, 28, 29 தேதிகளில் நாமக்கல் ஸ்பைரோ பிரைம்
-            பப்ளிக் பள்ளியில் நடந்தது.
+            The 42nd Tamil Nadu State-Level Silambam Championship – 2026,
+            organized by the Tamil Nadu Silambatta Kazhagam under the advice and
+            guidance of Silambam Father Dr. M. Rajendran, IAS, was held on
+            November 27, 28, and 29, 2026, at Spiro Prime Public School,
+            Namakkal.
           </p>
-          <p className="font-bold text-sm pt-2"> Thanks for Times of Puducherry</p>
+          <p className="font-bold text-sm pt-2">
+            {" "}
+            Thanks for Times of Puducherry
+          </p>
           <a
             href="https://timesofpuducherry.com/42vathu-manila-silampatta-contest-44/"
             target="_blank"
             rel="noopener noreferrer"
             className="mr-auto ml-auto w-full text-left mt-8"
           >
-            <button className="bg-sky-500 rounded-md text-white font-medium px-8 py-2 cursor-pointer transition hover:bg-blue-950">
+            <StarBorder
+              color="#fff"
+              trailColor="#fff"
+              duration={4}
+              direction="clockwise"
+              stars={1}
+              trailLength={0.3}
+              thickness={1}
+              radius={12}
+              glow={0.6}
+              hover="lap"
+              sparkle={false}
+              clickPulse
+              className="rounded-md text-white font-bold text-lg"
+            >
               Read More
-            </button>
+            </StarBorder>
           </a>
         </div>
       </div>
@@ -111,11 +143,12 @@ function Press() {
         </a>
         <div className="w-full md:w-1/2 flex flex-col items-center justify-center md:items-start">
           <h4 className="text-left font-bold text-3xl mb-2">
-            44 பதக்கங்கள் வென்று திருச்சி வீரர்கள் இரட்டைச் சாம்பியன் சாதனை!
+            44 Medals Won by Trichy Athletes in Double Championship Victory!
           </h4>
           <p className="w-full font-medium text-center md:text-justify">
-            42-வது மாநில சிலம்பாட்ட போட்டியில் திருச்சி மாவட்ட வீரர்கள் இரட்டைச்
-            சாம்பியன் பட்டம் வென்று சாதனை மொத்தம் 44 பதக்கங்கள் பெற்றனர்.
+            Trichy District athletes achieved a remarkable feat by winning
+            double championship titles at the 42nd State-Level Silambam
+            Championship, securing a total of 44 medals.
           </p>
           <p className="font-bold text-sm pt-2"> Thanks for Angusam</p>
           <a
@@ -124,9 +157,23 @@ function Press() {
             rel="noopener noreferrer"
             className="mr-auto ml-auto w-full text-left mt-8"
           >
-            <button className="bg-sky-500 rounded-md text-white font-medium px-8 py-2 cursor-pointer transition hover:bg-blue-950">
+            <StarBorder
+              color="#fff"
+              trailColor="#fff"
+              duration={4}
+              direction="clockwise"
+              stars={1}
+              trailLength={0.3}
+              thickness={1}
+              radius={12}
+              glow={0.6}
+              hover="lap"
+              sparkle={false}
+              clickPulse
+              className="rounded-md text-white font-bold text-lg"
+            >
               Read More
-            </button>
+            </StarBorder>
           </a>
         </div>
       </div>

@@ -128,6 +128,11 @@ function Header() {
                             Members
                           </Link>
                         </li>
+                        <li className="relative block cursor-pointer transition hover:transition-all">
+                          <Link to="/referee" className=" relative flex items-center text-md text-blue-900 hover:bg-blue-500 hover:text-white p-2 py-4 cursor-pointer transition hover:transition-all">
+                            Referee
+                          </Link>
+                        </li>
                       </ul>
                     </a>
                   </li>

@@ -13,7 +13,7 @@ function Board() {
       {/* <div className="bg-blue-900 opacity-90 relative mt-24 bg-contain h-48 sm:h-[420px] sm:mt-28 sm:bg-cover">  
         <div className="relative w-full flex justify-center items-center flex-col pt-[12%]">
               <h1 className="text-white text-2xl font-extrabold uppercase lg:text-5xl md:text-2xl  pb-4 text-shadow-lg/30">
-                Trichirappalli District Board of Mememers
+                Tiruchirappalli  District Board of Mememers
               </h1>             
         </div>
       </div>    */}
@@ -21,7 +21,7 @@ function Board() {
         <div className="about-banner w-full "></div>
         <div className="relative min-h-50 flex items-center justify-center align-middle md:min-h-100 md:items-center">
           <h1 className="text-white text-center pt-10 leading-10 text-2xl font-extrabold uppercase lg:text-5xl md:text-4xl text-shadow-lg/30 md:leading-16">
-            Trichirappalli District Silambatta Kazhgam <br /> Board of Mememers
+            Tiruchirappalli  District Silambatta Kazhgam <br /> Board of Mememers
           </h1>
         </div>
       </div>

@@ -49,56 +49,72 @@ const Team = () => {
 
           <div className="bg-gray-200 p-10">
             <div className="realtive flex items-center w-full gap-2 justify-center pb-10">
-              <div className="border-t-3 w-15 border-blue-600"></div>
+              <div className="border-t-3 w-10 md:w-15 border-blue-600"></div>
               <h2 className="text-xl md:text-3xl font-bold text-blue-800">Leading Team</h2>
-              <div className="border-t-3 w-15 border-blue-600"></div>
+              <div className="border-t-3 w-10 md:w-15 border-blue-600"></div>
             </div>
 
-            <div className="relative flex flex-col justify-between w-full align-middle items-center gap-10 md:flex-row">
+            <div className="relative flex flex-col justify-start w-full align-middle items-center gap-10 md:flex-row">
               <div className="rounded-2xl w-full md:w-1/3 flex items-center gap-5 bg-white p-5 flex-col md:flex-row">
                 <div className=" relative rounded-full bg-gray-200 w-3/4 md:w-[30%]">
                   <img className="w-full h-full object-cover rounded-full" src= {clubList.masterimageId ? clubList.masterimageId : userImg} alt="" />
                 </div>
                 <div className="relative flex flex-col items-center justify-center md:items-start">
-                  <div className="flex gap-1 items-center justify-center">
+                  <div className="flex items-center justify-center flex-col md:flex-row md:gap-1">
                       <h4 className="text-2xl font-semibold">{clubList.mastername}</h4>
                        <p className="text-[10px] font-bold relative top-1">{clubList.masterQulification}</p>
                   </div>   
                   <h6 className="text-blue-900">Founder & Master</h6>
+                  <h6 className="text-blue-900">{clubList.tdskPosting ? clubList.tdskPosting +', TDSK' : ""}</h6>
                 </div>
               </div>
-              <div className="rounded-2xl w-full md:w-1/3 flex items-center gap-5 bg-white p-5 flex-col md:flex-row">
-                <div className="rounded-full bg-gray-200 w-3/4 md:w-[30%]">
-                  <img className="w-full h-full object-cover rounded-full" src= {clubList.fmaleimageId ? clubList.fmaleimageId : userImg} alt="" />
-                </div>
-                <div className="relative flex flex-col items-center justify-center md:items-start">
-                  <div className="flex gap-1 items-center justify-center">
-                      <h4 className="text-2xl font-semibold">{clubList.femalecocah}</h4>
-                       <p className="text-[10px] font-bold relative top-1">{clubList.femaleQulification}</p>
-                  </div>  
-                  <h6 className="text-blue-900">Female Coach</h6>
-                </div>
-              </div>
-              <div className="rounded-2xl w-full md:w-1/3 flex items-center gap-5 bg-white p-5 flex-col md:flex-row">
-                <div className="rounded-full bg-gray-200 w-3/4 md:w-[30%]">
-                  <img className="w-full h-full object-cover rounded-full" src= {clubList.maleimageId ? clubList.maleimageId : userImg} alt="" />
-                </div>
-                <div className="relative flex flex-col items-center justify-center md:items-start">
-                  <div className="flex gap-1 items-center justify-center">
-                      <h4 className="text-2xl font-semibold">{clubList.malecoach}</h4>
-                       <p className="text-[10px] font-bold relative top-1">{clubList.maleQulfiacation}</p>
-                  </div>  
-                  <h6 className="text-blue-900">Male Coach</h6>
-                </div>
-              </div>
+              
+                {(clubList.femalecocah || clubList.malecoach) && (
+                  <>
+
+                    {clubList.femalecocah && (
+                      <div className="rounded-2xl w-full md:w-1/3 flex items-center gap-5 bg-white p-5 flex-col md:flex-row">
+                        <div className="rounded-full bg-gray-200 w-3/4 md:w-[30%]">
+                          <img className="w-full h-full object-cover rounded-full" src= {clubList.fmaleimageId ? clubList.fmaleimageId : userImg} alt="" />
+                        </div>
+                        <div className="relative flex flex-col items-center justify-center md:items-start">
+                          <div className="flex items-center justify-center flex-col md:flex-row md:gap-1">
+                              <h4 className="text-2xl font-semibold">{clubList.femalecocah}</h4>
+                              <p className="text-[10px] font-bold relative top-1">{clubList.femaleQulification}</p>
+                          </div>  
+                          <h6 className="text-blue-900">Female Coach</h6>
+                        </div>
+                      </div>
+                    )}
+
+                    {clubList.malecoach && (
+                      <div className="rounded-2xl w-full md:w-1/3 flex items-center gap-5 bg-white p-5 flex-col md:flex-row">
+                        <div className="rounded-full bg-gray-200 w-3/4 md:w-[30%]">
+                          <img className="w-full h-full object-cover rounded-full" src= {clubList.maleimageId ? clubList.maleimageId : userImg} alt="" />
+                        </div>
+                        <div className="relative flex flex-col items-center justify-center md:items-start">
+                          <div className="flex items-center justify-center flex-col md:flex-row md:gap-1">
+                              <h4 className="text-2xl font-semibold">{clubList.malecoach}</h4>
+                              <p className="text-[10px] font-bold relative top-1">{clubList.maleQulfiacation}</p>
+                          </div>  
+                          <h6 className="text-blue-900">Male Coach</h6>
+                        </div>
+                      </div>
+                    )}
+
+                  </>
+                )}
+
+
+
             </div>
 
             <div className="flex flex-col items-center justify-between gap-10 w-full mt-15 mb-5 md:flex-row lg:flex-row">
               <div className="w-full bg-linear-to-tl from-white-500 to-blue-900 h-96 rounded-2xl md:w-1/2">  
-              <img className="w-full h-full object-cover rounded-2xl" src= {clubList.aboutImg ? clubList.aboutImg : userImg} alt={clubList.clubname} />          
+              <img className="w-full h-full object-cover rounded-2xl" src= {clubList.aboutImg ? clubList.aboutImg : "userImg"} alt={clubList.clubname} />          
               </div>
               <div className="w-full text-center md:w-1/2 md:text-left">
-                <h3 className="text-4xl font-bold text-blue-950 pb-4 capitalize">
+                <h3 className="text-2xl md:text-4xl font-bold text-blue-950 pb-4 capitalize">
                   About {clubList.clubname}
                 </h3>
                 <p className="font-medium text-lg text-blue-950">
@@ -127,9 +143,9 @@ const Team = () => {
             </div>
 
             <div className="realtive flex items-center w-full gap-2 justify-center py-10 md:py-20">
-              <div className="border-t-3 w-15 border-blue-600"></div>
-              <h2 className="text-xl md:text-3xl font-bold text-blue-800">Contact Deatils</h2>
-              <div className="border-t-3 w-15 border-blue-600"></div>
+              <div className="border-t-3 w-10 md:w-15 border-blue-600"></div>
+              <h2 className="text-xl md:text-3xl font-bold text-blue-800">Contact Details</h2>
+              <div className="border-t-3 w-10 md:w-15 border-blue-600"></div>
             </div>
 
 
@@ -148,7 +164,7 @@ const Team = () => {
               </div>
               <div className="social-media flex flex-col gap-2 w-3/4 items-start align-middle">          
                 <h6 className="text-lg text-left font-bold text-blue-800">{clubList.clubname} Social Media</h6>
-                <div className="flex justify-content items-center gap-2 flex-row">
+                <div className="flex justify-content items-center gap-2 flex-row" flex-wrap>
                 <p><a className="hover:text-yellow-800 hover:underline" href={clubList.facebook ? clubList.facebook : '#'} target="_blank" rel="noopener noreferrer"> Facebook</a></p>
                 | <p><a className="hover:text-yellow-800 hover:underline" href={clubList.instagram ? clubList.instagram : '#'} target="_blank" rel="noopener noreferrer"> Instagram</a></p>
                 | <p><a className="hover:text-yellow-800 hover:underline" href={clubList.youtube ? clubList.youtube : '#'} target="_blank" rel="noopener noreferrer"> Youtube</a></p>

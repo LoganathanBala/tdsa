@@ -1,6 +1,21 @@
 import DotGrid from "../../components/DotGrid";
 import Header from "../inc/Header";
 import Footer from "../inc/Footer";
+import Carousel from "../../components/Carousel";
+import Image1 from "../images/about-banner.png";
+import Image2 from "../images/banner-image.png";
+import Image3 from "../images/general-banner.png";
+
+
+
+const items = [
+  // { title: 'Open fields', description: 'Bright skies over rapeseed in full bloom.', image: '/fields.jpg' },
+  // { title: 'Moonrise', description: 'The same field, quiet under a full moon.', image: '/moon.jpg' },
+  // { title: 'The pier', description: 'Clear water and a long walk out.', image: '/pier.jpg' }
+  {title: 'Image 1', description: 'Bright skies over rapeseed in full bloom.', image: Image1},
+  {title: 'Image 2', description: 'Bright skies over rapeseed in full bloom.', image: Image2},
+  {title: 'Image 3', description: 'Bright skies over rapeseed in full bloom.', image: Image3}
+];
 
 function About() {
   return (
@@ -18,8 +33,8 @@ function About() {
 
       <div className="container flex gap-10 my-10 flex-col md:flex-row">
         <div className="w-full bg-linear-to-tl from-white-500 to-blue-900 h-96 md:w-1/2"></div>
-        <div className="w-full md:w-1/2 flex flex-col items-start justify-center">
-          <h4 className="text-center font-bold text-3xl mb-2">Our Legacy</h4>
+        <div className="w-full md:w-1/2 flex flex-col items-center justify-center md:items-start">
+          <h4 className="text-center font-bold text-4xl mb-2">Our Legacy</h4>
           <p className="w-full font-medium text-center md:text-justify">
             Established in <b>1981</b>, the <b>Tiruchirappalli District Silambam Association (TDSA)</b> has been a is the official
             district governing body dedicated to, he promotion, development, and
@@ -40,7 +55,7 @@ function About() {
           </p>
         </div>
       </div>
-      <p className="container"> This collective
+      <p className="container text-center md:text-left"> This collective
             effort led to the successful hosting of the <b>State Level Silambam Championship</b> at <b>BHEL, Tiruchirappalli</b> in <b>2010</b>, further reinforcing the
             district's reputation as a prominent centre for Silambam. In <b>2024</b>, <b>Mr. S. Senthil Kumar</b> was elected Secretary at
             the State General Body Meeting, ushering in a new chapter in the
@@ -70,14 +85,30 @@ function About() {
         </p>
       </div>
 
-      <div className="container mb-10">
-        <h5 className="text-2xl text-center py-8">Image Silder</h5>
-        <div className="flex gap-5 flex-row items-center flex-wrap md:justify-center">
-          <div className="border-2 border-blue-900 rounded-2xl w-full h-40 md:w-1/4"></div>
-          <div className="border-2 border-blue-900 rounded-2xl w-full h-40 md:w-1/4"></div>
-          <div className="border-2 border-blue-900 rounded-2xl w-full h-40 md:w-1/4"></div>
-        </div>
-      </div>
+      
+
+    <div className="realtive flex justify-center items-center bg-linear-to-tl from-blue-500 to-white-900 p-20 mt-20">
+      <Carousel
+        items={items}
+        baseWidth={940}
+        aspectRatio={1.6}
+        effect="scale"
+        indicator="bars"
+        frame={false}
+        arrows
+        loop
+        autoplay
+        autoplayDelay={4000}
+        pauseOnHover
+        // theme="dark"
+        peek={64}
+        gap={16}
+        radius={20}
+        draggable
+        round={false}
+        className="w-full"
+    />
+    </div>
 
       <Footer />
     </>

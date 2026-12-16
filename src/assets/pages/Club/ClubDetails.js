@@ -50,6 +50,29 @@ import TamilvelAbout from "../../images/about/tamilvel-silambakoodam-about.jpg";
 
 
 // Club Logo Images Imports
+import AgathiyarLogo  from "../../images/logo/agathiyar-silambamkoodam.png";
+import AyngaranLogo  from "../../images/logo/ayngaran-kalaikoodam.png";
+import BailvanLogo  from "../../images/logo/bailvan-ramamoorthi-silambam-school.png";
+import BharathiLogo  from "../../images/logo/bharathi-silambakoodam.png";
+import BhishmarLogo   from "../../images/logo/bhishmar-silamba-kalaikoodam.png";
+import DynamicLogo  from "../../images/logo/dynamic-street-fight-academy.png";
+import JothivelLogo   from "../../images/logo/jothivel-silambakoodam.png";
+import NanbargalLogo   from "../../images/logo/nanbargal-silambakoodam.png";
+import NellukuthiyarLogo   from "../../images/logo/nellukuthiyar-silambakoodam.png";
+import PorkalaiLogo   from "../../images/logo/porkalai.png";
+import SevvelyazhiLogo   from "../../images/logo/sev-vel-yazhi-silambam-kalaikoodam.png";
+import SmsaLogo   from "../../images/logo/smsa.png";
+import SriammanLogo   from "../../images/logo/sri-amman.png";
+import SrimaruthiLogo   from "../../images/logo/sri-maruthi-silambakoodam.png";
+import UthamarLogo   from "../../images/logo/uthamar.png";
+import VeeraguruLogo   from "../../images/logo/veeraguru.png";
+import VelanLogo   from "../../images/logo/velan-kalaikoodam.png";
+import VelavanLogo   from "../../images/logo/velavan-silambakoodam.png";
+import VengaiLogo   from "../../images/logo/vengai-silambakoodam.png";
+import VivekanandaLogo   from "../../images/logo/vivekananda-silambakoodam.png";
+import YuthakaviLogo   from "../../images/logo/yuthakavi-silambakoodam.png";
+import AnjaneyaLogo   from "../../images/logo/anjaneya-silambakoodam.png";
+import LvskLogo   from "../../images/logo/lvsk.png";
 import TamilvelLogo from "../../images/logo/tamilvel-silambakoodam.png";
 
 
@@ -58,16 +81,17 @@ export const clubpeople = [{
   clubname: 'Agathiyar Silamba koodam',
 
   masterimageId: '',
-  mastername: 'B.Manikandan',
+  mastername: 'J.Manikandan',
   masterQulification: 'DME',
+  tdskPosting: 'Youth wing secretary',
 
   fmaleimageId: '', 
-  femalecocah: 'Female Cocah Name',
-  femaleQulification: 'B.Sc.,',
+  femalecocah: null,
+  femaleQulification: '',
 
   maleimageId: '',
-  malecoach: 'Male Coach Name',
-  maleQulfiacation: 'B.A.',
+  malecoach: 'P.Muthaiya',
+  maleQulfiacation: '',
 
   aboutImg: '',
   aboutContent: 'c;onasd;ocnsd;onco; isdnco;in sdoicn;o isdncjio ndoivnioudfvio bfiuvnoidf iuvhfdoi vnouipdfn voipdfnoip vndfjio voidf nvuiodlviondo nojndopi ncpoidsncpoi sdnpocinsd oicnoi ',
@@ -77,109 +101,211 @@ export const clubpeople = [{
   studentsTrained: '80',
   awardsReceived: '20',   
   
-  clubLogo: '',
+  clubLogo: AgathiyarLogo,
   bannerImg: '',
+  address: '',
+
+  facebook: '',
+  instagram: '',
+  youtube: '',
+
+  branch1: 'EB Road',
+  branch1link: 'E.b road ,vedhathri nagar',
+  branch2: '',
+  branch2link: '',
+  branch3: '',  
+  branch3link: '',
 }, {
   id: 1,
   clubname: 'Ayngaran Kalai Koodam',
+
   masterimageId: '',
   mastername: 'D.Vinodh Kumar',
   masterQulification: 'B.Com',
+
   fmaleimageId: '',   
   femalecocah: 'Female Cocah Name',
   femaleQulification: 'B.Sc.,',
+
   maleimageId: '',
   malecoach: 'Male Coach Name',
   maleQulfiacation: 'B.A.,',
+
   aboutImg: '',
   aboutContent: 'spaceflight calculations',
+
   totalPlayers: '300',
   experience: '24',
   studentsTrained: '150',
   awardsReceived: '10', 
-  clubLogo: '',
-bannerImg: '',
+
+  clubLogo: AyngaranLogo,
+  bannerImg: '',
+  address: '',
+
+  facebook: '',
+  instagram: '',
+  youtube: '',
+
+  branch1: '',
+  branch1link: '',
+  branch2: '',
+  branch2link: '',
+  branch3: '',  
+  branch3link: '',
 }, {
   id: 2,
   clubname: 'Bailvan Ramamurthi Silamba Koodam',
+  
   masterimageId: '',
   mastername: 'R.Janakiraman',
   masterQulification: '',
+
   fmaleimageId: '',   
   femalecocah: 'Female Cocah Name',
   femaleQulification: 'B.Sc.,',
+
   maleimageId: '',
   malecoach: 'Male Coach Name',
   maleQulfiacation: 'B.A.,',
+
   aboutImg: '',
   aboutContent: 'spaceflight calculations',
+
   totalPlayers: '50',
   experience: '8',
   studentsTrained: '30',
   awardsReceived: '5', 
-  clubLogo: '',
-bannerImg: '',
+
+  clubLogo: BailvanLogo,
+  bannerImg: '',
+  address: '',
+
+  facebook: '',
+  instagram: '',
+  youtube: '',
+
+  branch1: '',
+  branch1link: '',
+  branch2: '',
+  branch2link: '',
+  branch3: '',  
+  branch3link: '',
 }, {
   id: 3,
   clubname: 'Bharathi Silamba Koodam',
+
   masterimageId: '',
   mastername: 'P.SETHUPATHI',
   masterQulification: 'MBA',
+
   fmaleimageId: '',   
   femalecocah: 'Female Cocah Name',
   femaleQulification: 'B.Sc.,',
+
   maleimageId: '',
   malecoach: 'Male Coach Name',
   maleQulfiacation: 'B.A.,',
+
   aboutImg: '',
   aboutContent: 'spaceflight calculations',
+
   totalPlayers: '150',
   experience: '8',
   studentsTrained: '40',
   awardsReceived: '3',
-  clubLogo: '',
-bannerImg: '', 
+
+  clubLogo: BharathiLogo,
+  bannerImg: '', 
+  address: '',
+
+  facebook: '',
+  instagram: '',
+  youtube: '',
+
+  branch1: '',
+  branch1link: '',
+  branch2: '',
+  branch2link: '',
+  branch3: '',  
+  branch3link: '',
 },
 {
   id: 4,
   clubname: 'Dynamic Street fight Silambam Academy',
+
   masterimageId: '',
   mastername: 'P.Umarani',
   masterQulification: 'B.Com',
+
   fmaleimageId: '',   
   femalecocah: 'S.Hemalatha',
   femaleQulification: 'B.E.(EEE)',
+
   maleimageId: '',
   malecoach: 'P.SHANMUGAM',
   maleQulfiacation: 'B.P.T',
+
   aboutImg: '',
   aboutContent: 'spaceflight calculations',
+  
   totalPlayers: '150',
   experience: '8',
   studentsTrained: '40',
   awardsReceived: '3',
-  clubLogo: '',
-bannerImg: '', 
+
+  clubLogo: DynamicLogo,
+  bannerImg: '', 
+  address: '',
+
+  facebook: '',
+  instagram: '',
+  youtube: '',
+
+  branch1: '',
+  branch1link: '',
+  branch2: '',
+  branch2link: '',
+  branch3: '',  
+  branch3link: '',
 },{
   id: 5,
   clubname: 'Everest Silabatta Kalaikoodam',
+
   masterimageId: '',
   mastername: 'R.Thangavelu',
   masterQulification: 'BBA',
+
   fmaleimageId: '',   
   femalecocah: 'Female Cocah Name',
-  femaleQulification: 'B.Sc.,',     
+  femaleQulification: 'B.Sc.,',    
+
   maleimageId :'',
   malecoach: 'Male Coach Name',
   maleQulfiacation: 'B.A.,',
+
   aboutImg: '',
   aboutContent: 'spaceflight calculations',
+
   totalPlayers: '150',
   experience: '8',
   studentsTrained: '40',
   awardsReceived: '3',
+
   clubLogo: '',
-bannerImg: '',
+  bannerImg: '',
+  address: '',
+
+  facebook: '',
+  instagram: '',
+  youtube: '',
+
+  branch1: '',
+  branch1link: '',
+  branch2: '',
+  branch2link: '',
+  branch3: '',  
+  branch3link: '',
 },{
   id: 6,
   clubname: 'Guru Karna Silamba Koodam',
@@ -206,6 +332,18 @@ bannerImg: '',
 
   clubLogo: '',
   bannerImg: '',
+  address: '',
+
+  facebook: '',
+  instagram: '',
+  youtube: '',
+
+  branch1: '',
+  branch1link: '',
+  branch2: '',
+  branch2link: '',
+  branch3: '',  
+  branch3link: '',
 },{
   id: 7,
   clubname: 'Jothivel Silambak koodam',
@@ -230,328 +368,628 @@ bannerImg: '',
   studentsTrained: '40',
   awardsReceived: '3',
 
-  clubLogo: '',
- bannerImg: '',
+  clubLogo: JothivelLogo,
+  bannerImg: '',
+  address: '',
+
+  facebook: '',
+  instagram: '',
+  youtube: '',
+
+  branch1: '',
+  branch1link: '',
+  branch2: '',
+  branch2link: '',
+  branch3: '',  
+  branch3link: '',
 },{
   id: 8,
   clubname: 'Karthick Silambam Pasarai',
+
   masterimageId: '', 
   mastername: 'K.Sathya',
-  masterQulification: 'B.Ped.',   
+  masterQulification: 'B.Ped.',  
+
   fmaleimageId: '',   
   femalecocah: 'Female Cocah Name',
   femaleQulification: 'B.Sc.,',     
+
   maleimageId :'',
   malecoach: 'Male Coach Name',
   maleQulfiacation: 'B.A.,',
+
   aboutImg: '', 
   aboutContent: 'spaceflight calculations',
+
   totalPlayers: '150',
   experience: '8',
   studentsTrained: '40',
   awardsReceived: '3',
+
   clubLogo: '',
-bannerImg: '',
+  bannerImg: '',
+  address: '',
+
+  facebook: '',
+  instagram: '',
+  youtube: '',
+
+  branch1: '',
+  branch1link: '',
+  branch2: '',
+  branch2link: '',
+  branch3: '',  
+  branch3link: '',
 },{
   id: 9,
   clubname: 'Muthamizh Silamba Koodam',
+
   masterimageId: '', 
   mastername: 'B.Saravanan',
   masterQulification: '',   
+
   fmaleimageId: '',
   femalecocah: 'Female Cocah Name',
-  femaleQulification: 'B.Sc.,',     
+  femaleQulification: 'B.Sc.,',  
+
   maleimageId :'',
   malecoach: 'Male Coach Name',
   maleQulfiacation: 'B.A.,',
+
   aboutImg: '', 
   aboutContent: 'spaceflight calculations',
+
   totalPlayers: '150',
   experience: '8',
   studentsTrained: '40',
   awardsReceived: '3',
+
   clubLogo: '',
-bannerImg: '',
+  bannerImg: '',
+  address: '',
+
+  facebook: '',
+  instagram: '',
+  youtube: '',
+
+  branch1: '',
+  branch1link: '',
+  branch2: '',
+  branch2link: '',
+  branch3: '',  
+  branch3link: '',
 },{
   id: 10,
-  clubname: 'Nallukuthiyar Silamba Koodam',
+  clubname: 'Nellukuthiyar Silamba Koodam',
+
   masterimageId: '', 
   mastername: 'S.Saravanan',  
   masterQulification: 'MCA',
+
   fmaleimageId: '',
   femalecocah: 'Female Cocah Name',
-  femaleQulification: 'B.Sc.,',     
+  femaleQulification: 'B.Sc.,',   
+
   maleimageId :'',
   malecoach: 'Male Coach Name',
   maleQulfiacation: 'B.A.,',
+
   aboutImg: '', 
   aboutContent: 'spaceflight calculations',
+
   totalPlayers: '150',
   experience: '8',
   studentsTrained: '40',
   awardsReceived: '3',
-  clubLogo: '',
-bannerImg: '',
+
+  clubLogo: NellukuthiyarLogo,
+  bannerImg: '',
+  address: '',
+
+  facebook: '',
+  instagram: '',
+  youtube: '',
+
+  branch1: '',
+  branch1link: '',
+  branch2: '',
+  branch2link: '',
+  branch3: '',  
+  branch3link: '',
 },{
   id: 11,
   clubname: 'L Veerappan Silambatta Kazhagam',
+
   masterimageId: '', 
   mastername: 'N.Logeshvaran',  
   masterQulification: 'M.Ped',
+
   fmaleimageId: '',
   femalecocah: 'Female Cocah Name',
-  femaleQulification: 'B.Sc.,',     
+  femaleQulification: 'B.Sc.,',  
+
   maleimageId :'',
   malecoach: 'Male Coach Name',     
   maleQulfiacation: 'B.A.,',
+  
   aboutImg: '', 
-  aboutContent: 'spaceflight calculations',   
+  aboutContent: 'spaceflight calculations',  
+
   totalPlayers: '150',
   experience: '8',
   studentsTrained: '40',
   awardsReceived: '3',
-  clubLogo: '',
-bannerImg: '',
+
+  clubLogo: LvskLogo,
+  bannerImg: '',
+  address: '',
+
+  facebook: '',
+  instagram: '',
+  youtube: '',
+
+  branch1: '',
+  branch1link: '',
+  branch2: '',
+  branch2link: '',
+  branch3: '',  
+  branch3link: '',
 },{
   id: 12,
   clubname: 'Mellur Sundhara Vinayagar Silambakoodam',
+
   masterimageId: '', 
   mastername: 'S.R.Dhanabal',  
   masterQulification: '',
+
   fmaleimageId: '',
   femalecocah: 'Female Cocah Name', 
   femaleQulification: 'B.Sc.,',
+
   maleimageId :'',
   malecoach: 'Male Coach Name',
   maleQulfiacation: 'B.A.,',
+
   aboutImg: '', 
-  aboutContent: 'spaceflight calculations',   
- totalPlayers: '150',
+  aboutContent: 'spaceflight calculations', 
+
+  totalPlayers: '150',
   experience: '8',
   studentsTrained: '40',
   awardsReceived: '3',
+
   clubLogo: '',
-bannerImg: '',
+  bannerImg: '',
+  address: '',
+
+  facebook: '',
+  instagram: '',
+  youtube: '',
+
+  branch1: '',
+  branch1link: '',
+  branch2: '',
+  branch2link: '',
+  branch3: '',  
+  branch3link: '',
 },{
   id: 13,
   clubname: 'Minnal Silambam Academy',
+
   masterimageId: '', 
   mastername: 'M.Vairavel',  
   masterQulification: 'B.Ped.',
+
   fmaleimageId: '',
   femalecocah: 'Female Cocah Name', 
   femaleQulification: 'B.Sc.,',
+
   maleimageId :'',
   malecoach: 'Male Coach Name',
   maleQulfiacation: 'B.A.,',
+
   aboutImg: '', 
-  aboutContent: 'spaceflight calculations',   
+  aboutContent: 'spaceflight calculations',  
+
   totalPlayers: '150',
   experience: '8',
   studentsTrained: '40',
   awardsReceived: '3',
+
   clubLogo: '',
-bannerImg: '',
+  bannerImg: '',
+  address: '',
+
+  facebook: '',
+  instagram: '',
+  youtube: '',
+
+  branch1: '',
+  branch1link: '',
+  branch2: '',
+  branch2link: '',
+  branch3: '',  
+  branch3link: '',
 },{
   id: 14,
   clubname: 'Nanbargal Silamba Koodam',
+  
   masterimageId: '', 
   mastername: 'G.N.Shanmugasundaram',  
   masterQulification: '',
+
   fmaleimageId: '',
   femalecocah: 'Female Cocah Name', 
   femaleQulification: 'B.Sc.,',
+
   maleimageId :'',
   malecoach: 'Male Coach Name', 
   maleQulfiacation: 'B.A.,',
+
   aboutImg: '', 
   aboutContent: 'spaceflight calculations',   
+
   totalPlayers: '150',
   experience: '8',
   studentsTrained: '40',
   awardsReceived: '3',
-  clubLogo: '',
-bannerImg: '',
+
+  clubLogo: NanbargalLogo,
+  bannerImg: '',
+  address: '',
+
+  facebook: '',
+  instagram: '',
+  youtube: '',
+
+  branch1: '',
+  branch1link: '',
+  branch2: '',
+  branch2link: '',
+  branch3: '',  
+  branch3link: '',
 },{
   id: 15,
   clubname: 'Porkalai Silamba Koodam',
+
   masterimageId: '',
   mastername: 'Vignesh',  
   masterQulification: 'B.Ped.',
+
   fmaleimageId: '',
   femalecocah: 'Female Cocah Name', 
   femaleQulification: 'B.Sc.,',
+
   maleimageId :'',
   malecoach: 'Male Coach Name',
   maleQulfiacation: 'B.A.,',
+
   aboutImg: '', 
-  aboutContent: 'spaceflight calculations',   
+  aboutContent: 'spaceflight calculations', 
+   
   totalPlayers: '150',
   experience: '8',
   studentsTrained: '40',
   awardsReceived: '3',
-  clubLogo: '',
-bannerImg: '',
+
+  clubLogo: PorkalaiLogo,
+  bannerImg: '',
+  address: '',
+
+  facebook: '',
+  instagram: '',
+  youtube: '',
+
+  branch1: '',
+  branch1link: '',
+  branch2: '',
+  branch2link: '',
+  branch3: '',  
+  branch3link: '',
 },{
   id: 16,
   clubname: 'Sev Vel yazhi Silamba kalaikoodam',
+
   masterimageId: '',
   mastername: 'R.Vijaykumar',  
   masterQulification: '',
+
   fmaleimageId: '',
   femalecocah: 'Female Cocah Name', 
   femaleQulification: 'B.Sc.,',
+
   maleimageId :'',
   malecoach: 'Male Coach Name',
   maleQulfiacation: 'B.A.,',
+
   aboutImg: '',   
   aboutContent: 'spaceflight calculations',
+
   totalPlayers: '150',
   experience: '8',
   studentsTrained: '40',
   awardsReceived: '3',
-  clubLogo: '',
-bannerImg: '',
+
+  clubLogo: SevvelyazhiLogo,
+  bannerImg: '',
+  address: '',
+
+  facebook: '',
+  instagram: '',
+  youtube: '',
+
+  branch1: '',
+  branch1link: '',
+  branch2: '',
+  branch2link: '',
+  branch3: '',  
+  branch3link: '',
 },{
   id: 18,
   clubname: 'South Indian Martial Arts Sports Association',
+
   masterimageId: '',
   mastername: 'B.Manikandan',  
   masterQulification: '',
+
   fmaleimageId: '',
   femalecocah: 'Female Cocah Name',
   femaleQulification: 'B.Sc.,',
+
   maleimageId :'',
   malecoach: 'Male Coach Name',
   maleQulfiacation: 'B.A.,',
+  
   aboutImg: '',   
   aboutContent: 'spaceflight calculations',
+
   totalPlayers: '150',
   experience: '8',
   studentsTrained: '40',
   awardsReceived: '3',
-  clubLogo: '',
-bannerImg: '',
+
+  clubLogo: SmsaLogo,
+  bannerImg: '',
+  address: '',
+
+  facebook: '',
+  instagram: '',
+  youtube: '',
+
+  branch1: '',
+  branch1link: '',
+  branch2: '',
+  branch2link: '',
+  branch3: '',  
+  branch3link: '',
 },{
   id: 19,
   clubname: 'Sri Amman Silamba Koodam',
+
   masterimageId: '',   
   mastername: ' G.Aakash',
   masterQulification: 'BCA',
+
   fmaleimageId: '',
   femalecocah: 'Female Cocah Name',
   femaleQulification: 'B.Sc.,',
+
   maleimageId :'',
   malecoach: 'Male Coach Name',
   maleQulfiacation: 'B.A.,',
+
   aboutImg: '',
   aboutContent: 'spaceflight calculations',
+
   totalPlayers: '150',
   experience: '8',
   studentsTrained: '40',
   awardsReceived: '3',
-  clubLogo: '',
-bannerImg: '',
+
+  clubLogo: SriammanLogo,
+  bannerImg: '',
+  address: '',
+
+  facebook: '',
+  instagram: '',
+  youtube: '',
+
+  branch1: '',
+  branch1link: '',
+  branch2: '',
+  branch2link: '',
+  branch3: '',  
+  branch3link: '',
 },{
   id: 20,
   clubname: 'Sri Anginaya Silamba Koodam',
+
   masterimageId: '',   
   mastername: 'P.Varatharajan',
   masterQulification: '',
+
   fmaleimageId: '',
   femalecocah: 'Female Cocah Name',
   femaleQulification: 'B.Sc.,',
+
   maleimageId :'',
   malecoach: 'Male Coach Name',
   maleQulfiacation: 'B.A.,',
+
   aboutImg: '', 
   aboutContent: 'spaceflight calculations',
+
   totalPlayers: '150',
   experience: '8',
   studentsTrained: '40',
   awardsReceived: '3',
-  clubLogo: '',
-bannerImg: '',
+
+  clubLogo: AnjaneyaLogo,
+  bannerImg: '',
+  address: '',
+
+  facebook: '',
+  instagram: '',
+  youtube: '',
+
+  branch1: '',
+  branch1link: '',
+  branch2: '',
+  branch2link: '',
+  branch3: '',  
+  branch3link: '',
 },{
   id: 21,
   clubname: 'Sri Maruthi Silambu Koodam',
+
   masterimageId: '',   
   mastername: 'K.Gurusamy',
   masterQulification: 'B.Com',
+
   fmaleimageId: '',
   femalecocah: 'Female Cocah Name',
   femaleQulification: 'B.Sc.,',
+
   maleimageId :'',
   malecoach: 'Male Coach Name',
   maleQulfiacation: 'B.A.,',
+
   aboutImg: '', 
   aboutContent: 'spaceflight calculations',
+
   totalPlayers: '150',
   experience: '8',
   studentsTrained: '40',
   awardsReceived: '3',
-  clubLogo: '',
-bannerImg: '',
+
+  clubLogo: SrimaruthiLogo,
+  bannerImg: '',
+  address: '',
+
+  facebook: '',
+  instagram: '',
+  youtube: '',
+
+  branch1: '',
+  branch1link: '',
+  branch2: '',
+  branch2link: '',
+  branch3: '',  
+  branch3link: '',
 },{
   id: 22,
   clubname: 'Suruli Andavar Silamba Koodam',
+
   masterimageId: '',   
   mastername: 'K.Kameshwaran',
   masterQulification: 'B.Ped.',
+
   fmaleimageId: '',
   femalecocah: 'Female Cocah Name',
   femaleQulification: 'B.Sc.,',
+
   maleimageId :'',
   malecoach: 'Male Coach Name',
   maleQulfiacation: 'B.A.,',
+  
   aboutImg: '', 
   aboutContent: 'spaceflight calculations',
+  
   totalPlayers: '150',
   experience: '8',
   studentsTrained: '40',
   awardsReceived: '3',
+
   clubLogo: '',
-bannerImg: '',
+  bannerImg: '',
+  address: '',
+
+  facebook: '',
+  instagram: '',
+  youtube: '',
+
+  branch1: '',
+  branch1link: '',
+  branch2: '',
+  branch2link: '',
+  branch3: '',  
+  branch3link: '',
 },{
   id: 23,
-  clubname: 'S S Thangavel Silamba Koodam',
+  clubname: 'SS Thangavel Silamba Koodam',
+
   masterimageId: '',   
   mastername: 'T.Tamilselvi',
   masterQulification: 'B.Ped.',
+
   fmaleimageId: '',
   femalecocah: 'Female Cocah Name',
   femaleQulification: 'B.Sc.,',
+
   maleimageId :'',
   malecoach: 'Male Coach Name',
   maleQulfiacation: 'B.A.,',
+
   aboutImg: '',
   aboutContent: 'S S Thangavel Silamba Koodam Content spaceflight calculations',
+
   totalPlayers: '150',
   experience: '8',
   studentsTrained: '40',
   awardsReceived: '3',
+
   clubLogo: '',
-bannerImg: '',
+  bannerImg: '',
+  address: '',
+
+  facebook: '',
+  instagram: '',
+  youtube: '',
+
+  branch1: '',
+  branch1link: '',
+  branch2: '',
+  branch2link: '',
+  branch3: '',  
+  branch3link: '',
 },{
   id: 24,
   clubname: 'Tamilan Silambam Pasarai',
+
   masterimageId: '',   
   mastername: 'M.Karthick Raghunath',
   masterQulification: 'B.Ped.',
+
   fmaleimageId: '',
   femalecocah: 'Female Cocah Name',
   femaleQulification: 'B.Sc.,',
+
   maleimageId :'',
   malecoach: 'Male Coach Name',
   maleQulfiacation: 'B.A.,',
+
   aboutImg: '',
   aboutContent: 'Tamilan Silambam Pasarai content spaceflight calculations',
+
   totalPlayers: '150',
   experience: '8',
   studentsTrained: '40',
   awardsReceived: '3',
+
   clubLogo: '',
-bannerImg: '',
+  bannerImg: '',
+  address: '',
+
+  facebook: '',
+  instagram: '',
+  youtube: '',
+
+  branch1: '',
+  branch1link: '',
+  branch2: '',
+  branch2link: '',
+  branch3: '',  
+  branch3link: '',
 },{
   id: 25,
   clubname: 'Tamilvel Silamba Koodam',
@@ -579,195 +1017,436 @@ bannerImg: '',
   clubLogo: TamilvelLogo,
   bannerImg: TamilvelBanner,
   address: 'No. 1, Naidu Store, North Muthuraja Street, Puthur, Trichy - 620017, Tamil Nadu, India',
+
   facebook: 'https://www.facebook.com/tamilvelsilambam/',
   instagram: 'https://www.instagram.com/tamilvel.silambakoodam/',
   youtube: 'https://www.youtube.com/@Tamilvel_Silambamkoodam',
+
   branch1: 'Ramakirshana Middle School, Puthur, Trichy',
   branch1link: 'https://maps.app.goo.gl/TTCbmabWmvU3Jv959',
   branch2: 'Samudhaya koodam, Nachikurichy, Trichy',
-  branch2link: 'https://goo.gl/maps/1k5Z6g7Q2v8y9F3A9',
+  branch2link: 'https://maps.app.goo.gl/XAyQfHSTWH3B5Goq5',
   branch3: 'LMS Elementary School, Chunabukarenpatti, Trichy',  
-  branch3link: 'https://goo.gl/maps/1k5Z6g7Q2v8y9F3A9',
+  branch3link: 'https://maps.app.goo.gl/3yY9sJk75ny6xu6w9',
 
 },{
   id: 26,
   clubname: 'Thaikalai Silamba Koodam',
+  
   masterimageId: '',   
   mastername: 'P.Subramani',
   masterQulification: 'B.Ped.',
+
   fmaleimageId: '',
   femalecocah: 'Female Cocah Name',
   femaleQulification: 'B.Sc.,',
+
   maleimageId :'',
   malecoach: 'Male Coach Name',
   maleQulfiacation: 'B.A.,',
+
   aboutImg: '', 
   aboutContent: 'spaceflight calculations',
+
   totalPlayers: '150',
   experience: '8',
   studentsTrained: '40',
   awardsReceived: '3',
+
   clubLogo: '',
   bannerImg: '',
+  address: '',
+
+  facebook: '',
+  instagram: '',
+  youtube: '',
+
+  branch1: '',
+  branch1link: '',
+  branch2: '',
+  branch2link: '',
+  branch3: '',  
+  branch3link: '',
 },{
   id: 27,
   clubname: 'Veeraguru Sillamba Koodam',
+
   masterimageId: '',   
   mastername: 'Saravana Bawa',
   masterQulification: 'B.Ped.',
+
   fmaleimageId: '',
   femalecocah: 'Female Cocah Name',
   femaleQulification: 'B.Sc.,',
+
   maleimageId :'',
   malecoach: 'Male Coach Name',
   maleQulfiacation: 'B.A.,',
+
   aboutImg: '', 
   aboutContent: 'Veeraguru Sillamba Koodam Content spaceflight calculations',
+
   totalPlayers: '150',
   experience: '8',
   studentsTrained: '40',
   awardsReceived: '3',
-  clubLogo: '',
-bannerImg: '',
+
+  clubLogo: VeeraguruLogo,
+  bannerImg: '',
+  address: '',
+
+  facebook: '',
+  instagram: '',
+  youtube: '',
+
+  branch1: '',
+  branch1link: '',
+  branch2: '',
+  branch2link: '',
+  branch3: '',  
+  branch3link: '',
 },{
   id: 28,
   clubname: 'Vetri Silamba Koodam',
+
   masterimageId: '',   
   mastername: 'R.Chinthanai Selvan',
   masterQulification: 'B.Ped.',
+
   fmaleimageId: '',
   femalecocah: 'Female Cocah Name',
   femaleQulification: 'B.Sc.,',
+
   maleimageId :'',
   malecoach: 'Male Coach Name',
   maleQulfiacation: 'B.A.,',
+
   aboutImg: '', 
   aboutContent: 'Vetri Silamba Koodam Content spaceflight calculations',
+
   totalPlayers: '150',
   experience: '8',
   studentsTrained: '40',
   awardsReceived: '3',
+
   clubLogo: '',
-bannerImg: '',
+  bannerImg: '',
+  address: '',
+
+  facebook: '',
+  instagram: '',
+  youtube: '',
+
+  branch1: '',
+  branch1link: '',
+  branch2: '',
+  branch2link: '',
+  branch3: '',  
+  branch3link: '',
 },{
   id: 29,
   clubname: 'Velan Silamba Koodam',
+
   masterimageId: '',   
   mastername: 'G.Moulin',  
   masterQulification: 'B.Ped.',
+
   fmaleimageId: '',
   femalecocah: 'Female Cocah Name',
   femaleQulification: 'B.Sc.,',
+
   maleimageId :'',
   malecoach: 'Male Coach Name',
   maleQulfiacation: 'B.A.,',
+
   aboutImg: '',
   aboutContent: 'Velan Silamba Koodam Content spaceflight calculations',
+
   totalPlayers: '150',
   experience: '8',
   studentsTrained: '40',
   awardsReceived: '3',
-  clubLogo: '',
-bannerImg: '',
+
+  clubLogo: VelanLogo,
+  bannerImg: '',
+  address: '',
+
+  facebook: '',
+  instagram: '',
+  youtube: '',
+
+  branch1: '',
+  branch1link: '',
+  branch2: '',
+  branch2link: '',
+  branch3: '',  
+  branch3link: '',
 },{
   id: 30,
   clubname: 'Velavan Silamba Kalai Koodam',
+
   masterimageId: '',
   mastername: 'T.Loganathan',  
   masterQulification: 'B.Ped.',
+
   fmaleimageId: '',
   femalecocah: 'Female Cocah Name',
   femaleQulification: 'B.Sc.,',
+
   maleimageId :'',
   malecoach: 'Male Coach Name',
   maleQulfiacation: 'B.A.,',
+
   aboutImg: '',
   aboutContent: 'spaceflight calculations',
+
   totalPlayers: '150',
   experience: '8',
   studentsTrained: '40',
   awardsReceived: '3',
-  clubLogo: '',
-bannerImg: '',
+
+  clubLogo: VelavanLogo,
+  bannerImg: '',
+  address: '',
+
+  facebook: '',
+  instagram: '',
+  youtube: '',
+
+  branch1: '',
+  branch1link: '',
+  branch2: '',
+  branch2link: '',
+  branch3: '',  
+  branch3link: '',
 },{
   id: 31,
   clubname: 'Vengai veeran silambam Koodam',
+
   masterimageId: '',
   mastername: 'S.Manikandan',  
   masterQulification: 'B.Ped.',
+
   fmaleimageId: '',
   femalecocah: 'Female Cocah Name',
   femaleQulification: 'B.Sc.,',
+
   maleimageId :'',
   malecoach: 'Male Coach Name',
   maleQulfiacation: 'B.A.,',
+
   aboutImg: '',
   aboutContent: 'Vengai veeran silambam Koodam Content spaceflight calculations',
+
   totalPlayers: '150',
   experience: '8',
   studentsTrained: '40',
   awardsReceived: '3',
-  clubLogo: '',
-bannerImg: '',
+
+  clubLogo: VengaiLogo,
+  bannerImg: '',
+  address: '',
+
+  facebook: '',
+  instagram: '',
+  youtube: '',
+
+  branch1: '',
+  branch1link: '',
+  branch2: '',
+  branch2link: '',
+  branch3: '',  
+  branch3link: '',
 },{
   id: 32,
   clubname: 'Vivekanantha Silamba Kooadam',
+
   masterimageId: '',
   mastername: 'Agathishwaran',  
   masterQulification: 'B.Ped.',
+  
   fmaleimageId: '',
   femalecocah: 'Female Cocah Name',
   femaleQulification: 'B.Sc.,',
+
   maleimageId :'',
   malecoach: 'Male Coach Name',
   maleQulfiacation: 'B.A.,',
+
   aboutImg: '', 
   aboutContent: 'spaceflight calculations',
+
   totalPlayers: '150',
   experience: '8',
   studentsTrained: '40',
   awardsReceived: '3',
-  clubLogo: '',
-bannerImg: '',
+
+  clubLogo: VivekanandaLogo,
+  bannerImg: '',
+  address: '',
+
+  facebook: '',
+  instagram: '',
+  youtube: '',
+
+  branch1: '',
+  branch1link: '',
+  branch2: '',
+  branch2link: '',
+  branch3: '',  
+  branch3link: '',
 },{
   id: 33,
   clubname: 'Uthamarkovil Cultural Arts And Sports Academy',
+
   masterimageId: '',
   mastername: 'S.Prasanna',  
   masterQulification: 'M.Sc., B.Ed.,',
+  
   fmaleimageId: '',
   femalecocah: 'Female Cocah Name',
   femaleQulification: 'B.Sc.,',
+
   maleimageId :'',
   malecoach: 'Male Coach Name',
   maleQulfiacation: 'B.A.,',
+
   aboutImg: '', 
   aboutContent: 'Uthamarkovil Cultural Arts And Sports Academy Content spaceflight calculations',
+
   totalPlayers: '150',
   experience: '8',
   studentsTrained: '40',
   awardsReceived: '3',
-  clubLogo: '',
-bannerImg: '',
+
+  clubLogo: UthamarLogo,
+  bannerImg: '',
+  address: '',
+
+  facebook: '',
+  instagram: '',
+  youtube: '',
+
+  branch1: '',
+  branch1link: '',
+  branch2: '',
+  branch2link: '',
+  branch3: '',  
+  branch3link: '',
 },{
   id: 34,
   clubname: 'Yuthakavi Silambatt Koodam',
+
   masterimageId: '',
   mastername: 'P.Boobash Kumar',  
   masterQulification: 'M.Sc., B.Ed.,',
+  
   fmaleimageId: '',
   femalecocah: 'Female Cocah Name',
   femaleQulification: 'B.Sc.,',
+
   maleimageId :'',
   malecoach: 'Male Coach Name',
   maleQulfiacation: 'B.A.,',
+
   aboutImg: '', 
   aboutContent: 'Yuthakavi Silambatt Koodam Content spaceflight calculations',
+
   totalPlayers: '150',
   experience: '8',
   studentsTrained: '40',
   awardsReceived: '3',
+
+  clubLogo: YuthakaviLogo,
+  bannerImg: '',
+  address: '',
+
+  facebook: '',
+  instagram: '',
+  youtube: '',
+
+  branch1: '',
+  branch1link: '',
+  branch2: '',
+  branch2link: '',
+  branch3: '',  
+  branch3link: '',
+},
+{
+  id: 35,
+  clubname: 'Mass Sports Academy',
+
+  masterimageId: '',
+  mastername: 'Mathew',  
+  masterQulification: 'B.Sc',
+  
+  fmaleimageId: '',
+  femalecocah: 'Female Cocah Name',
+  femaleQulification: 'B.Sc.,',
+
+  maleimageId :'',
+  malecoach: 'Male Coach Name',
+  maleQulfiacation: 'B.A.,',
+
+  aboutImg: '', 
+  aboutContent: 'Yuthakavi Silambatt Koodam Content spaceflight calculations',
+
+  totalPlayers: '150',
+  experience: '8',
+  studentsTrained: '40',
+  awardsReceived: '3',
+
   clubLogo: '',
   bannerImg: '',
+  address: '',
+
+  facebook: '',
+  instagram: '',
+  youtube: '',
+
+  branch1: '',
+  branch1link: '',
+  branch2: '',
+  branch2link: '',
+  branch3: '',  
+  branch3link: '',
+},{
+  id: 36,
+  clubname: 'Bhishmar Silamba Kalaikoodam',
+
+  masterimageId: '',
+  mastername: 'N.Govintharaj',  
+  masterQulification: '',
+  
+  fmaleimageId: '',
+  femalecocah: 'Female Cocah Name',
+  femaleQulification: 'B.Sc.,',
+
+  maleimageId :'',
+  malecoach: 'Male Coach Name',
+  maleQulfiacation: 'B.A.,',
+
+  aboutImg: '', 
+  aboutContent: 'Yuthakavi Silambatt Koodam Content spaceflight calculations',
+
+  totalPlayers: '150',
+  experience: '8',
+  studentsTrained: '40',
+  awardsReceived: '3',
+
+  clubLogo: BhishmarLogo,
+  bannerImg: '',
+  address: '',
+
+  facebook: '',
+  instagram: '',
+  youtube: '',
+
+  branch1: '',
+  branch1link: '',
+  branch2: '',
+  branch2link: '',
+  branch3: '',  
+  branch3link: '',
 }
 ];
