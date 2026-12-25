@@ -2,10 +2,13 @@ import Header from "../inc/Header.jsx";
 import Footer from "../inc/Footer.jsx";
 import userImg from "../images/user.png";
 import genralBanner from "../images/general-banner.png";
+import mailIcon from "../images/mail-icon.png";
+import mobileIcon from "../images/mobile-icon.png";
+import locationIcon from "../images/location-icon.png";
+
 import { useParams } from "react-router-dom";
 import { clubpeople } from "./Club/ClubDetails.js";
 import createSlug from "./Club/createSlug.js";
-import { useNavigate } from "react-router-dom";
  
 const Team = () => {
   const { clubname } = useParams();
@@ -109,7 +112,7 @@ const Team = () => {
 
             </div>
 
-            <div className="flex flex-col items-center justify-between gap-10 w-full mt-15 mb-5 md:flex-row lg:flex-row">
+            <div className="flex flex-col items-start justify-between gap-10 w-full mt-15 mb-5 lg:flex-row">
               <div className="w-full bg-linear-to-tl from-white-500 to-blue-900 h-96 rounded-2xl md:w-1/2">  
               <img className="w-full h-full object-cover rounded-2xl" src= {clubList.aboutImg ? clubList.aboutImg : "userImg"} alt={clubList.clubname} />          
               </div>
@@ -125,19 +128,19 @@ const Team = () => {
 
             <div className="p-8 rounded-lg flex justify-center items-center gap-5 bg-blue-950 w-full mt-15 flex-wrap md:flex-row md:p-10 md:gap-0">
               <div className="flex justify-center items-center gap-2 w-40 md:w-1/4 flex-col">
-                <h4 className="text-5xl font-bold text-white">{clubList.totalPlayers}</h4>
+                <h4 className="text-5xl font-bold text-white">{clubList.totalPlayers ? clubList.totalPlayers : '00'}</h4>
                 <h6 className="text-md font-semibold text-white">Total Players</h6>
               </div>
               <div className="flex justify-center items-center gap-2 w-40 md:w-1/4 flex-col">
-                <h4 className="text-5xl font-bold text-white">{clubList.experience}+</h4>
-                <h6 className="text-md font-semibold text-white">Experience</h6>
+                <h4 className="text-5xl font-bold text-white">{clubList.experience ? clubList.experience : '00'}+</h4>
+                <h6 className="text-md font-semibold text-white">Yeras of Experience</h6>
               </div>
               <div className="flex justify-center items-center gap-2 w-40 md:w-1/4 flex-col">
-              <h4 className="text-5xl font-bold text-white">{clubList.studentsTrained}+</h4>
+              <h4 className="text-5xl font-bold text-white">{clubList.studentsTrained ? clubList.studentsTrained : '00'}+</h4>
                 <h6 className="text-md font-semibold text-white">Students Trained</h6>
               </div>
               <div className="flex justify-center items-center gap-2 w-40 md:w-1/4 flex-col">
-              <h4 className="text-5xl font-bold text-white">{clubList.awardsReceived}+</h4>
+              <h4 className="text-5xl font-bold text-white">{clubList.awardsReceived ? clubList.awardsReceived : '00'}+</h4>
                 <h6 className="text-md font-semibold text-white">Awards Recevied</h6>
               </div>
             </div>
@@ -151,20 +154,50 @@ const Team = () => {
 
             <div className="w-full flex justify-between gap-5 items-start flex-col md:flex-row md:mx-4 mb-10">
               <div className="address gap-1 flex flex-col w-3/4 align-middle">
-              <h6 className="text-lg text-left font-bold text-blue-800">{clubList.clubname} Address</h6>
-                <p>{clubList.address ? clubList.address : 'Address not available'}</p>
+              <h6 className="text-lg text-left font-bold text-blue-800">{clubList.clubname} Address</h6>                
+                {clubList.address ?  
+                <>
+                  <div className="flex gap-1 items-center">
+                    <img className="w-5" src= {locationIcon} alt="location-icon" /> :
+                    <p className="">{clubList.address ? clubList.address : 'Address not available'}</p>
+                  </div>
+                </> : ''}
+                {clubList.mailId ?  
+                <>
+                  <div className="flex gap-1 items-center">
+                    <img className="w-5" src= {mailIcon} alt="mail-icon" /> :
+                    <a className="hover:text-yellow-800 hover:underline" href={`mailto:${clubList.mailId}`} >{clubList.mailId}</a>
+                  </div>
+                </> : ''}
+                {clubList.cnumaber ?  
+                <>
+                  <div className="flex gap-1 items-center">
+                    <img className="w-5" src = {mobileIcon} alt="mobile-icon" /> :
+                    <a className="hover:text-yellow-800 hover:underline" href={`tel:${clubList.cnumaber}`} >{clubList.cnumaber}</a>
+                  </div>
+                </> : ''}                
               </div>              
               <div className="branches flex flex-col gap-2 w-3/4 align-middle">
                 <h6 className="text-lg text-left font-bold text-blue-800">{clubList.clubname} Branches</h6>
                 <ul className="list-disc list-inside flex flex-col gap-1">
                   <li><a className="hover:underline hover:text-yellow-800" href={clubList.branch1link ? clubList.branch1link : '#'} target="_blank" rel="noopener noreferrer">{clubList.branch1 ? clubList.branch1 : 'Branch 1'}</a></li>
-                  <li><a className="hover:underline hover:text-yellow-800" href={clubList.branch2link ? clubList.branch2link : '#'} target="_blank" rel="noopener noreferrer">{clubList.branch2 ? clubList.branch2 : 'Branch 2'}</a></li>
-                  <li><a className="hover:underline hover:text-yellow-800" href={clubList.branch3link ? clubList.branch3link : '#'} target="_blank" rel="noopener noreferrer">{clubList.branch3 ? clubList.branch3 : 'Branch 3'}</a></li>
+                  {clubList.branch2link ?
+                   <>
+                    <li><a className="hover:underline hover:text-yellow-800" href={clubList.branch2link ? clubList.branch2link : '#'} target="_blank" rel="noopener noreferrer">{clubList.branch2 ? clubList.branch2 : ''}</a></li>
+                   </> : 
+                   ''
+                   }
+                   {clubList.branch3link ?
+                   <>
+                    <li><a className="hover:underline hover:text-yellow-800" href={clubList.branch3link ? clubList.branch3link : '#'} target="_blank" rel="noopener noreferrer">{clubList.branch3 ? clubList.branch3 : ''}</a></li>
+                   </> : 
+                   ''
+                   }
                 </ul>
               </div>
               <div className="social-media flex flex-col gap-2 w-3/4 items-start align-middle">          
                 <h6 className="text-lg text-left font-bold text-blue-800">{clubList.clubname} Social Media</h6>
-                <div className="flex justify-content items-center gap-2 flex-row" flex-wrap>
+                <div className="flex justify-content items-center gap-2 flex-row flex-wrap">
                 <p><a className="hover:text-yellow-800 hover:underline" href={clubList.facebook ? clubList.facebook : '#'} target="_blank" rel="noopener noreferrer"> Facebook</a></p>
                 | <p><a className="hover:text-yellow-800 hover:underline" href={clubList.instagram ? clubList.instagram : '#'} target="_blank" rel="noopener noreferrer"> Instagram</a></p>
                 | <p><a className="hover:text-yellow-800 hover:underline" href={clubList.youtube ? clubList.youtube : '#'} target="_blank" rel="noopener noreferrer"> Youtube</a></p>

@@ -30,8 +30,8 @@ function Blogs() {
             role in the development, recognition and promotion of the
             traditional martial art of Silambam in Tamil Nadu.
           </p>
-          <a
-            href=""
+          <Link
+            to="/blogpage"
             target="_blank"
             rel="noopener noreferrer"
             className="mr-auto ml-auto w-full text-left mt-8"
@@ -53,7 +53,7 @@ function Blogs() {
             >
               Read More
             </StarBorder>
-          </a>
+          </Link>
         </div>
       </div>
 

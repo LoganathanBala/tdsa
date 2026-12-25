@@ -13,6 +13,7 @@ import Team from "./assets/pages/Team";
 import Blogs from "./assets/pages/Blogs";
 import Referee from "./assets/pages/Referee";
 import ScrollToTop from "./assets/pages/ScrollToTop";
+import BlogInnerPage from "./assets/pages/BlogsPAge"
 
 function App() {
   return (
@@ -33,6 +34,7 @@ function App() {
             <Route path="/contact" element={<Contact />} />
             <Route path="/members/:clubname" element={<Team />} />
             <Route path="/referee" element={<Referee />} />
+            <Route path="/blogspage" element={<BlogInnerPage  />} />
           </Routes>
         </Router>
         

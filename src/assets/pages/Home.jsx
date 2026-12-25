@@ -144,7 +144,7 @@ function Home() {
         <h4 className="worksans text-2xl text-white font-bold text-center pb-2">
           Building Opportunity, Developing Champions
         </h4>
-        <p className=" text-white font-medium w-full text-center pb-4 sm:px-0 md:px-10 lg:px-50">
+        <p className=" text-blue-950 font-medium w-full text-center pb-4 sm:px-0 md:px-10 lg:px-50">
           Established in 1981, the Tiruchirappalli District Silambam Association
           (TDSA) has been a is the official district governing body dedicated
           to, he promotion, development, and preservation of Silambam, one of
@@ -186,7 +186,7 @@ function Home() {
           </Link>
       </div>
 
-      <div className="realtive flex flex-col items-center gap-10 p-5 md:flex-row lg:p-10 lg:px-20">
+      <div className="realtive flex flex-col items-center justify-center gap-10 p-5 md:flex-row lg:p-10 lg:px-20">
         <div className="w-full sm:w-1/2">
           <h3 className="text-4xl font-bold text-blue-950 pb-4 text-center sm:text-left">
             Latest News
@@ -205,9 +205,8 @@ function Home() {
           <Link
             to={"/press"}
             rel="noopener noreferrer"
-            className="mr-auto ml-auto w-full text-left mt-8"
-          >
-            
+            className="mr-auto ml-auto w-full flex justify-center items-center md:justify-start mt-8"
+          >            
             <StarBorder
               color="#fff"
               trailColor="#fff"
