@@ -1,8 +1,9 @@
 import DotGrid from "../../components/DotGrid";
 import Header from "../inc/Header";
 import Footer from "../inc/Footer";
-import NklStateMatch from "../pdf/42nd-Tamilnadu-Silambattam-Championship-2026-State-Match-Results.pdf";
 import StarBorder from "../../components/StarBorder";
+import StateReferees from "../pdf/TDSK-State-Referee-List.pdf";
+import NationalReferee from "../pdf/TDSK-National-Referee-List.pdf";
 import { Link } from "react-router-dom";
 
 function Referee() {
@@ -37,10 +38,11 @@ function Referee() {
             </p>
           </div>
           <div className="w-full md:w-1/4 flex flex-col items-center justify-center">
-            <Link
-              src=""
+            <a
+              href={NationalReferee}
+              target="_blank"
               rel="noopener noreferrer"
-              // className="mr-auto ml-auto w-full text-left mt-8"
+              className="mr-auto ml-auto w-full text-left mt-8"
             >
               
               <StarBorder
@@ -60,7 +62,7 @@ function Referee() {
               >
                 Downlaod List
               </StarBorder>
-            </Link>
+            </a>
           </div>
         </div>
 
@@ -82,10 +84,11 @@ function Referee() {
             </p>
           </div>
           <div className="w-full md:w-1/4 flex flex-col items-center justify-center">
-            <Link
-              src=""
+            <a
+              href={StateReferees}
+              target="_blank"
               rel="noopener noreferrer"
-              // className="mr-auto ml-auto w-full text-left mt-8"
+              className="mr-auto ml-auto w-full text-left mt-8"              
             >
               
               <StarBorder
@@ -105,7 +108,7 @@ function Referee() {
               >
                 Download List
               </StarBorder>
-            </Link>
+            </a>
           </div>
         </div>
 
