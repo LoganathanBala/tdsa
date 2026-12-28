@@ -50,7 +50,6 @@ import NellukuthiyarSundaravalli from "../../images/female-coach/sundaravalli.pn
 import SevvelyazhiThirisha from "../../images/female-coach/thirisha.png";
 import YuthakaviVinitha from "../../images/female-coach/vinitha.png";
 import VelanYasika from "../../images/female-coach/yasika.png";
-
 import TamilvelDurga from "../../images/female-coach/durga-tamilvel-silambakoodam.png";
 
 
