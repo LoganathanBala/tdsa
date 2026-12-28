@@ -4,7 +4,7 @@ import AgathiyarMani from "../../images/masters/agathiyar-mani.png";
 // import AyngaranVinodh from "../../images/masters/agathiyar-mani.png";
 import BailvanJanakiraman from "../../images/masters/bailvan-janakiramen.png";
 import BharathiSethupathi from "../../images/masters/bharathi-sethubathi.png";
-import BishmerGovitharaj from "../../images/masters/bishmer-govitharaj.png";
+// import BishmerGovitharaj from "../../images/masters/bishmer-govitharaj.png";
 import DynamicUmarani from "../../images/masters/dynamic-uma.png";
 import EverestThangavelu from "../../images/masters/everest-thangavelu.png";
 // import GuruKirthika from "../../images/masters/bharathi-sethubathi.png";
@@ -1609,7 +1609,7 @@ export const clubpeople = [
     id: 36,
     clubname: "Bhishmar Silamba Kalaikoodam",
 
-    masterimageId: BishmerGovitharaj,
+    masterimageId: '',
     mastername: "N.Govintharaj",
     masterQulification: "",
 
