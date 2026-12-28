@@ -7,10 +7,10 @@ import ShinyText from "../../components/ShinyText";
 import President from "../images/board/vijay.png";
 import Secretary from "../images/board/senthil.png";
 import Treasurer from "../images/board/hari.png";
-import VicePresident from "../images/masters/nanbargal-shanmugam.png";
+import VicePresident from "../images/board/shanmugam.png";
 import JointSecretary from "../images/masters/smsa-mani.png";
-import AsstJointSecretary from "../images/masters/lvsk-logu.png";
-import Jointsecretary from "../images/masters/veenagai-mani.png";
+import AsstJointSecretary from "../images/board/logu.png";
+import Jointsecretary from "../images/board/mani.png";
 import ItSecretary from "../images/masters/ytuhakavi-boobash.png";
 import AsstItSecretary from "../images/masters/nellukuthiyar-saravanan.png";
 import WomenrSecretary from "../images/masters/dynamic-uma.png";
@@ -19,10 +19,11 @@ import YoutjSecretary from "../images/masters/agathiyar-mani.png";
 import WelfareGvt1 from "../images/masters/minnal-vairam.png";
 import WelfareGvt2 from "../images/masters/velan-moulin.png";
 import Organizer from "../images/masters/bailvan-janakiramen.png";
-import GroupEventSecretary from "../images/masters/mutamil-saravanan.png";
-import ChiefTournamentDirector from "../images/male-coach/jothivel-gopal.png";
-import TournamentDirector1 from "../images/masters/loganathan-tamilvel-silambakoodam.png";
+import GroupEventSecretary from "../images/board/saravanan.png";
+import ChiefTournamentDirector from "../images/board/gopal.png";
+import TournamentDirector1 from "../images/board/logan.png";
 import TournamentDirector2 from "../images/board/gopi.png";
+import TournamentDirector3 from "../images/board/tamilselvi.png";
 
 
 
@@ -65,7 +66,7 @@ function BoardMembers() {
               />
             <div className="container relative w-full flex gap-10 flex-col justify-center flex-wrap mt-5 pb-10 md:flex-row md:gap-5">
               <div className="w-full flex flex-col items-center p-2 border-2 border-blue-900 rounded-md md:w-[31%]">
-                <div className="w-3/4 pt-5">
+                <div className="w-full pt-5">
                   <img className="w-full bg-gray-100 rounded-4xl" src={President ? President : userImg} alt="" />
                 </div>
                 <div className="text-center text-blue-900 my-5">
@@ -81,7 +82,7 @@ function BoardMembers() {
                   <img className="w-full h-full object-cover rounded-full" src= {Senthil} alt="Senthil Kumar" />
                   <img className="w-full rounded-4xl" src={Treasurer ? Treasurer : userImg} alt="" />
                 </div> */}
-                <div className="w-3/4 pt-5">
+                <div className="w-full pt-5">
                   <img className="w-full rounded-4xl" src={Secretary ? Secretary : userImg} alt="" />
                 </div>
                 <div className="text-center text-blue-900 my-5">
@@ -93,7 +94,7 @@ function BoardMembers() {
                 </div>
               </div>
               <div className="w-full flex flex-col items-center p-2 border-2 border-blue-900 rounded-md md:w-[31%]">
-                <div className="w-3/4 pt-5">
+                <div className="w-full pt-5">
                   <img className="w-full rounded-4xl" src={Treasurer ? Treasurer : userImg} alt="" />
                 </div>
                 <div className="text-center text-blue-900 my-5">
@@ -122,7 +123,7 @@ function BoardMembers() {
             />
             <div className="container relative w-full flex gap-5 flex-col justify-center flex-wrap mt-10 md:flex-row">
               <div className="w-full flex flex-col items-center p-2 border-2 border-blue-900 rounded-md md:w-[23%]">
-                <div className="w-3/4 pt-5">
+                <div className="w-full pt-5">
                   <img className="w-full rounded-4xl" src={VicePresident ? VicePresident : userImg} alt="" />
                 </div>
                 <div className="text-center text-blue-900 my-5">
@@ -132,7 +133,7 @@ function BoardMembers() {
                 </div>
               </div>
               <div className="w-full flex flex-col items-center p-2 border-2 border-blue-900 rounded-md md:w-[23%]">
-                <div className="w-3/4 pt-5">
+                <div className="w-full pt-5">
                   <img className="w-full rounded-4xl" src={JointSecretary ? JointSecretary : userImg} alt="" />
                 </div>
                 <div className="text-center text-blue-900 my-5">
@@ -142,7 +143,7 @@ function BoardMembers() {
                 </div>
               </div> 
               <div className="w-full flex flex-col items-center p-2 border-2 border-blue-900 rounded-md md:w-[23%]">
-                <div className="w-3/4 pt-5">
+                <div className="w-full pt-5">
                   <img className="w-full rounded-4xl" src={AsstJointSecretary ? AsstJointSecretary : userImg} alt="" />
                 </div>
                 <div className="text-center text-blue-900 my-5 relative">
@@ -157,7 +158,7 @@ function BoardMembers() {
                 </div>
               </div>  
               <div className="w-full flex flex-col items-center p-2 border-2 border-blue-900 rounded-md md:w-[23%]">
-                <div className="w-3/4 pt-5">
+                <div className="w-full pt-5">
                   <img className="w-full rounded-4xl" src={Jointsecretary ? Jointsecretary : userImg} alt="" />
                 </div>
                 <div className="text-center text-blue-900 my-5 relative">
@@ -189,7 +190,7 @@ function BoardMembers() {
               />
               <div className="container relative w-full flex gap-5 flex-col justify-center flex-wrap mt-10 md:flex-row">
                 <div className="w-full flex flex-col items-center p-2 border-2 border-blue-900 rounded-md md:w-[23%]">
-                  <div className="w-3/4 pt-5">
+                  <div className="w-full pt-5">
                     <img className="w-full rounded-4xl" src={ChiefTournamentDirector ? ChiefTournamentDirector : userImg} alt="" />
                   </div>
                   <div className="text-center text-blue-900 my-5">
@@ -202,8 +203,8 @@ function BoardMembers() {
                   </div>
                 </div> 
                 <div className="w-full flex flex-col items-center p-2 border-2 border-blue-900 rounded-md md:w-[23%]">
-                  <div className="w-3/4 pt-5">
-                    <img className="w-full rounded-4xl" src={userImg} alt="" />
+                  <div className="w-full pt-5">
+                    <img className="w-full rounded-4xl" src={TournamentDirector3} alt="" />
                   </div>
                   <div className="text-center text-blue-900 my-5 relative">
                     <h4 className="realtive text-2xl font-extrabold">
@@ -214,7 +215,7 @@ function BoardMembers() {
                   </div>
                 </div>         
                 <div className="w-full flex flex-col items-center p-2 border-2 border-blue-900 rounded-md md:w-[23%]">
-                  <div className="w-3/4 pt-5">
+                  <div className="w-full pt-5">
                     {/* <img className="rounded-full border-2 border-blue-900" src={Loganathan} alt="B.Loganathan" /> */}
                     <img className="w-full rounded-4xl" src={TournamentDirector1 ? TournamentDirector1 : userImg} alt="" />
                   </div>
@@ -229,7 +230,7 @@ function BoardMembers() {
                   </div>
                 </div>  
                 <div className="w-full flex flex-col items-center p-2 border-2 border-blue-900 rounded-md md:w-[23%]">
-                  <div className="w-3/4 pt-5">
+                  <div className="w-full pt-5">
                     <img className="w-full rounded-4xl" src={TournamentDirector2 ? TournamentDirector2 : userImg} alt="" />
                   </div>
                   <div className="text-center text-blue-900 my-5 relative">
@@ -260,7 +261,7 @@ function BoardMembers() {
               />
               <div className="container relative w-full flex gap-5 flex-col justify-center flex-wrap mt-10 md:flex-row">
                 <div className="w-full flex flex-col items-center p-2 border-2 border-blue-900 rounded-md md:w-[23%]">
-                  <div className="w-3/4 pt-5">
+                  <div className="w-full pt-5">
                     <img className="w-full rounded-4xl" src={ItSecretary ? ItSecretary : userImg} alt="" />
                   </div>
                   <div className="text-center text-blue-900 my-5">
@@ -276,7 +277,7 @@ function BoardMembers() {
                   </div>
                 </div>
                 <div className="w-full flex flex-col items-center p-2 border-2 border-blue-900 rounded-md md:w-[23%]">
-                  <div className="w-3/4 pt-5">
+                  <div className="w-full pt-5">
                     <img className="w-full rounded-4xl" src={AsstItSecretary ? AsstItSecretary : userImg} alt="" />
                   </div>
                   <div className="text-center text-blue-900 my-5 relative">
@@ -289,7 +290,7 @@ function BoardMembers() {
                   </div>
                 </div>
                 <div className="w-full flex flex-col items-center p-2 border-2 border-blue-900 rounded-md md:w-[23%]">
-                  <div className="w-3/4 pt-5">
+                  <div className="w-full pt-5">
                     <img className="w-full rounded-4xl" src={userImg} alt="" />
                   </div>
                   <div className="text-center text-blue-900 my-5 relative">
@@ -302,7 +303,7 @@ function BoardMembers() {
                   </div>
                 </div>
                 <div className="w-full flex flex-col items-center p-2 border-2 border-blue-900 rounded-md md:w-[23%]">
-                  <div className="w-3/4 pt-5">
+                  <div className="w-full pt-5">
                     <img className="w-full rounded-4xl" src={userImg} alt="" />
                   </div>
                   <div className="text-center text-blue-900 my-5 relative">
@@ -333,7 +334,7 @@ function BoardMembers() {
               />
               <div className="container relative w-full flex gap-5 flex-col justify-center flex-wrap mt-10 md:flex-row">
                 <div className="w-full flex flex-col items-center p-2 border-2 border-blue-900 rounded-md md:w-[23%]">
-                  <div className="w-3/4 pt-5">
+                  <div className="w-full pt-5">
                     <img className="w-full rounded-4xl" src={GroupEventSecretary ? GroupEventSecretary : userImg} alt="" />
                   </div>
                   <div className="text-center text-blue-900 my-5 relative">
@@ -343,7 +344,7 @@ function BoardMembers() {
                   </div>
                 </div>
                 <div className="w-full flex flex-col items-center p-2 border-2 border-blue-900 rounded-md md:w-[23%] ">
-                  <div className="w-3/4 pt-5">
+                  <div className="w-full pt-5">
                     <img className="w-full rounded-4xl" src={Organizer ? Organizer : userImg} alt="" />
                   </div>
                   <div className="text-center text-blue-900 my-5 relative">
@@ -355,7 +356,7 @@ function BoardMembers() {
                   </div>
                 </div>                          
                 <div className="w-full flex flex-col items-center p-2 border-2 border-blue-900 rounded-md md:w-[23%]">
-                  <div className="w-3/4 pt-5">
+                  <div className="w-full pt-5">
                     <img className="w-full rounded-4xl" src={WelfareGvt1 ? WelfareGvt1 : userImg} alt="" />
                   </div>
                   <div className="text-center text-blue-900 my-5 relative">
@@ -368,7 +369,7 @@ function BoardMembers() {
                   </div>
                 </div>
                 <div className="w-full flex flex-col items-center p-2 border-2 border-blue-900 rounded-md md:w-[23%]">
-                  <div className="w-3/4 pt-5">
+                  <div className="w-full pt-5">
                     <img className="w-full rounded-4xl" src={WelfareGvt2 ? WelfareGvt2 : userImg} alt="" />
                   </div>
                   <div className="text-center text-blue-900 my-5 relative">
@@ -398,7 +399,7 @@ function BoardMembers() {
               />
               <div className="container relative w-full flex gap-5 flex-col justify-center flex-wrap mt-10 md:flex-row">
                 <div className="w-full flex flex-col items-center p-2 border-2 border-blue-900 rounded-md md:w-[23%]">
-                  <div className="w-3/4 pt-5">
+                  <div className="w-full pt-5">
                     <img className="w-full rounded-4xl" src={WomenrSecretary ? WomenrSecretary : userImg} alt="" />
                   </div>
                   <div className="text-center text-blue-900 my-5 relative">
@@ -411,7 +412,7 @@ function BoardMembers() {
                   </div>
                 </div>
                 <div className="w-full flex flex-col items-center p-2 border-2 border-blue-900 rounded-md md:w-[23%]">
-                  <div className="w-3/4 pt-5">
+                  <div className="w-full pt-5">
                     <img className="w-full rounded-4xl" src={YoutjSecretary ? YoutjSecretary : userImg} alt="" />
                   </div>
                   <div className="text-center text-blue-900 my-5 relative">
@@ -424,7 +425,7 @@ function BoardMembers() {
                   </div>
                 </div>
                 <div className="w-full flex flex-col items-center p-2 border-2 border-blue-900 rounded-md md:w-[23%]">
-                  <div className="w-3/4 pt-5">
+                  <div className="w-full pt-5">
                     <img className="w-full rounded-4xl" src={StudentSecretary ? StudentSecretary : userImg} alt="" />
                   </div>
                   <div className="text-center text-blue-900 my-5 relative">
