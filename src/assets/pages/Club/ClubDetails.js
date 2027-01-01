@@ -35,6 +35,7 @@ import VengaiVeeranManikandan from "../../images/masters/veenagai-mani.png";
 import VivekananthaAgathishwaran from "../../images/masters/vivakanadha-agathishwaran.png";
 // import UthamarkovilPrasanna from "../../images/masters/bharathi-sethubathi.png";
 import YuthakaviBoobashKumar from "../../images/masters/ytuhakavi-boobash.png";
+import Kuravanjikashivishwanath from "../../images/masters/kuravanji-kashivishwanath.png";
 
 // Female Coach Images Imports
 import BailvanDivyasri from "../../images/female-coach/divyasri.png";
@@ -112,6 +113,8 @@ import SriAnjaneyaLogo from "../../images/logo/anjaneya-silambakoodam.png";
 import LvskLogo from "../../images/logo/lvsk.png";
 import TamilvelLogo from "../../images/logo/tamilvel-silambakoodam.png";
 import EvarestlLogo from "../../images/logo/evarest-silamba-kalai-koodam.png";
+import KuravanjiLogo from "../../images/logo/kuravanji-silamba-varisai.png";
+
 
 export const clubpeople = [
   // Agathiyar Silamba koodam
@@ -1756,6 +1759,48 @@ export const clubpeople = [
     awardsReceived: "3",
 
     clubLogo: "",
+    bannerImg: "",
+    address: "",
+
+    facebook: "",
+    instagram: "",
+    youtube: "",
+
+    branch1: "",
+    branch1link: "",
+    branch2: "",
+    branch2link: "",
+    branch3: "",
+    branch3link: "",
+    mailId: "",
+    cnumaber: "",
+  },
+  // Kuravanji Silamba varisai
+  {
+    id: 40,
+    clubname: "Kuravanji Silamba Varisai",
+
+    masterimageId: Kuravanjikashivishwanath,
+    mastername: "S.Kashivishwanath",
+    masterQulification: "",
+
+    fmaleimageId: "",
+    femalecocah: "Female Cocah Name",
+    femaleQulification: "B.Sc.,",
+
+    maleimageId: "",
+    malecoach: "Male Coach Name",
+    maleQulfiacation: "B.A.,",
+
+    aboutImg: "",
+    aboutContent: "Kuravanji Silamba varisai Content spaceflight calculations",
+
+    totalPlayers: "150",
+    experience: "8",
+    studentsTrained: "40",
+    awardsReceived: "3",
+
+    clubLogo: KuravanjiLogo,
     bannerImg: "",
     address: "",
 
